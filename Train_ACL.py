@@ -87,8 +87,6 @@ def main(model_name, exp_name, train_config_name, data_path_dict, save_path):
     model_conf_file = f'./config/model/{model_name}.yaml'
     model = getattr(import_module('modules.models'), config['model'])(model_conf_file, device)
     
-    ############################# Revision for keep training #############################
-    # model.load("/ceph_data/fovert/datasets/models/Param_14.pth")
 
     if rank == 0:
         print(f"Model '{model.__class__.__name__}' with configure file '{model_name}' is loaded")
@@ -200,12 +198,9 @@ def main(model_name, exp_name, train_config_name, data_path_dict, save_path):
         torch.cuda.empty_cache()
         gc.collect()
         
-        # W_temp 뽑아보기
-        #print(f"epoch : {epoch}", learnable_params)
-
+        
         module.train(True)
-        #print(f"l_params: {module.l_params}, f_params: {module.f_params}, t_params: {module.t_params}")
-
+        
         total_loss_per_epopch = 0.0
         loss_add_count = 0.0
 
@@ -232,7 +227,6 @@ def main(model_name, exp_name, train_config_name, data_path_dict, save_path):
                 placeholder_tokens = module.get_placeholder_token(prompt_template.replace('{}', ''))
                 placeholder_tokens = placeholder_tokens.repeat((train_dataloader.batch_size, 1)) # [B, 77]
                 
-                # 기존 아이디어
                 audio_driven_embedding, img_token, aud_token = module.encode_audio_ideas(audios.to(module.device), images.to(module.device),placeholder_tokens,
                                                              text_pos_at_prompt, prompt_length) # A: [B, 512]
                 audio_driven_embedding = audio_driven_embedding.half() # [B, 512]
@@ -241,11 +235,6 @@ def main(model_name, exp_name, train_config_name, data_path_dict, save_path):
                              'l_params': module.l_params, 'f_params': module.f_params, 't_params': module.t_params,
                              **out_dict}
                 
-                ############################# Revision for keep training #############################
-                # cosine_sim = torch.cosine_similarity(F.normalize(aud_token, dim=-1), F.normalize(img_token, dim=-1))
-                # count_val = (cosine_sim < 0).sum().item()
-                # count_all += count_val
-                # print(step, count_all)
 
 
                 for j, loss_name in enumerate(args.loss):
