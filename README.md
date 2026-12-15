@@ -96,6 +96,10 @@ $ bash Test_PTModels
 - VGG-Sound 144k trained model: [[Link]](https://drive.google.com/file/d/16sapp1pm0Ss4TvdBvVAoKx0k-4MyBFFF/view?usp=drive_link)
   - This model was trained using a 2-GPU setup.
 
+## Acknowledgments
+
+We used the [official Audio-Grounded Contrastive Learning (ACL-SSL) implementation](https://github.com/swimmiing/ACL-SSL) as a reference when developing AWM. We thank the authors for making their code publicly available.
+
 ## **Citation**
 
 If you use this project, please cite this project as:
