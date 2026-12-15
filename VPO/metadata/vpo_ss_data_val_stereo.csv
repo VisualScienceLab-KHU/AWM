@@ -1,0 +1,891 @@
+img_Id,ann_Ids,cateId,cateName,index,vgg_id,vgg_st,vgg_label,vgg_split,vgg_file,unique,split,audio_pos
+62491,432356,92,male,134656,dPK1EHYJYw8,520,"male speech, man speaking",train,dPK1EHYJYw8_000520,1,val,0.069
+53484,188901,92,male,27156,69T2FoZyCl8,30,"male speech, man speaking",train,69T2FoZyCl8_000030,1,val,0.465
+1146,1210803,92,male,20800,4Nz4Y5jq7ak,30,"male speech, man speaking",train,4Nz4Y5jq7ak_000030,1,val,0.34
+120070,424546,92,male,50228,D0o8vEFgjTY,30,"male speech, man speaking",train,D0o8vEFgjTY_000030,1,val,0.1539
+126552,458903,92,male,43450,B16MtmMXHow,30,"male speech, man speaking",train,B16MtmMXHow_000030,1,val,0.3149
+16099,2160901,92,male,103449,U50WSDIeJhw,240,"male speech, man speaking",train,U50WSDIeJhw_000240,1,val,0.6857
+144345,1244457,92,male,9455,1Ny2V_DJIrQ,30,"male speech, man speaking",train,1Ny2V_DJIrQ_000030,1,val,0.5559
+344264,453556,92,male,27754,6K_sQ3m-TvI,30,male singing,train,6K_sQ3m-TvI_000030,1,val,0.5199
+53644,496563,92,male,15932,34KKjNfDPtI,30,"male speech, man speaking",train,34KKjNfDPtI_000030,1,val,0.2292
+108407,509913,92,male,72685,JuSjGhIULuM,140,male singing,train,JuSjGhIULuM_000140,1,val,0.741
+365082,436880,92,male,46822,C1RzzFZtbn0,30,"male speech, man speaking",train,C1RzzFZtbn0_000030,1,val,0.5031
+13908,484874,92,male,194612,yShjWAkjvSg,80,male singing,train,yShjWAkjvSg_000080,1,val,0.5124
+329730,449628,92,male,8062,10RuctBoBuI,30,"male speech, man speaking",train,10RuctBoBuI_000030,1,val,0.314
+82147,455302,92,male,23835,5EW4tgQCOjk,2,"male speech, man speaking",train,5EW4tgQCOjk_000002,1,val,0.3846
+29541,433234,92,male,53381,DuvyW7RXJ0Y,30,"male speech, man speaking",train,DuvyW7RXJ0Y_000030,1,val,0.5469
+411733,424393,92,male,192086,xbLU6bfUx1Q,30,"male speech, man speaking",train,xbLU6bfUx1Q_000030,1,val,0.2293
+114788,1716508,92,male,175971,rCBFVARI-no,30,"male speech, man speaking",train,rCBFVARI-no_000030,1,val,0.7955
+6432,1727371,92,male,29412,6pTK_oBm_W0,30,male singing,train,6pTK_oBm_W0_000030,1,val,0.5566
+48863,421821,92,male,1563,-NePVwDgh_s,30,male singing,train,-NePVwDgh_s_000030,1,val,0.7611
+62129,223062,92,male,34638,8N8bqYwXIxY,30,"male speech, man speaking",train,8N8bqYwXIxY_000030,1,val,0.1718
+72210,537908,92,male,145770,h2f_Oapfryk,190,male singing,train,h2f_Oapfryk_000190,1,val,0.5079
+138585,458145,92,male,11240,1qMEZCBavA4,30,male singing,train,1qMEZCBavA4_000030,1,val,0.4721
+15220,1751495,92,male,27647,6IHTa8UpNUQ,30,male singing,train,6IHTa8UpNUQ_000030,1,val,0.7617
+127807,463837,92,male,45071,BVJNKURvirc,30,"male speech, man speaking",train,BVJNKURvirc_000030,1,val,0.7538
+386085,502623,92,male,17813,3ZDqlRN2xQI,30,"male speech, man speaking",train,3ZDqlRN2xQI_000030,1,val,0.4587
+58179,2163971,92,male,40238,A6i1XUWpI-A,30,"male speech, man speaking",train,A6i1XUWpI-A_000030,1,val,0.4643
+140617,495816,92,male,116400,YPasWepUe_Q,110,male singing,train,YPasWepUe_Q_000110,1,val,0.4585
+132617,184751,92,male,48769,CalQByLEuH0,30,"male speech, man speaking",train,CalQByLEuH0_000030,1,val,0.584
+420747,439670,92,male,17710,3X_aoQl85Ms,30,"male speech, man speaking",train,3X_aoQl85Ms_000030,1,val,0.6655
+111574,441642,92,male,32806,7oHHCFuGm4E,30,"male speech, man speaking",train,7oHHCFuGm4E_000030,1,val,0.3002
+26987,463620,92,male,47563,CExalGGnHYw,30,"male speech, man speaking",train,CExalGGnHYw_000030,1,val,0.6848
+435682,1724364,92,male,144812,gjyNJdw8rjs,250,male singing,train,gjyNJdw8rjs_000250,1,val,0.508
+109816,196678,92,male,130216,bukJZ1FxymQ,390,"male speech, man speaking",train,bukJZ1FxymQ_000390,1,val,0.3023
+71521,2204832,92,male,6933,0hRjGR5csmY,30,male singing,train,0hRjGR5csmY_000030,1,val,0.4138
+123939,468284,92,male,33700,866zQ-DFy1E,30,"male speech, man speaking",train,866zQ-DFy1E_000030,1,val,0.5139
+391662,482590,92,male,42817,ApIF8TB0AWs,30,"male speech, man speaking",train,ApIF8TB0AWs_000030,1,val,0.6132
+364284,486123,92,male,164195,n9bi8ntrRCQ,232,male singing,train,n9bi8ntrRCQ_000232,1,val,0.5002
+64474,222429,92,male,21069,4T3nzcwIpkQ,30,male singing,train,4T3nzcwIpkQ_000030,1,val,0.273
+56002,443976,92,male,5194,0GJsOYhaGW4,30,"male speech, man speaking",train,0GJsOYhaGW4_000030,1,val,0.4068
+416111,433808,92,male,11572,1wNX5cq512M,30,male singing,train,1wNX5cq512M_000030,1,val,0.5432
+321127,466479,92,male,25155,5brhuvIykPA,30,male singing,train,5brhuvIykPA_000030,1,val,0.5314
+343543,461704,92,male,59359,Fjxk2KpM7V4,70,male singing,train,Fjxk2KpM7V4_000070,1,val,0.6191
+412365,474357,92,male,26516,6-YaGIGenC0,30,male singing,train,6-YaGIGenC0_000030,1,val,0.4242
+129726,424996,92,male,4725,07yI6BlVAA0,30,"male speech, man speaking",train,07yI6BlVAA0_000030,1,val,0.7749
+88527,504811,92,male,71371,JVSVC-amWHQ,30,male singing,train,JVSVC-amWHQ_000030,1,val,0.5507
+125322,467454,92,male,33791,87Tdm1IasYA,30,"male speech, man speaking",train,87Tdm1IasYA_000030,1,val,0.3863
+348467,194657,92,male,21410,4Z0gzEP_VSM,30,male singing,train,4Z0gzEP_VSM_000030,1,val,0.4673
+12096,480127,92,male,22654,4v4Uo4DJEK8,30,male singing,train,4v4Uo4DJEK8_000030,1,val,0.5057
+101839,453683,92,male,21029,4SN4qd2DrFY,30,male singing,train,4SN4qd2DrFY_000030,1,val,0.8099
+330901,191828,92,male,26065,5s4gi2-d0nA,30,male singing,train,5s4gi2-d0nA_000030,1,val,0.5974
+70809,465129,92,male,37686,9K-DWvuXHI4,30,"male speech, man speaking",train,9K-DWvuXHI4_000030,1,val,0.468
+129216,445251,92,male,13662,2UgjOOxd9V0,30,male singing,train,2UgjOOxd9V0_000030,1,val,0.3617
+30290,214509,92,male,102315,TgrNR8-iekk,80,male singing,train,TgrNR8-iekk_000080,1,val,0.6009
+19994,209717,92,male,17370,3RrSgJrfVQQ,30,male singing,train,3RrSgJrfVQQ_000030,1,val,0.6324
+40399,475537,92,male,28922,6fo1MiQB-wM,30,"male speech, man speaking",train,6fo1MiQB-wM_000030,1,val,0.6658
+43625,492214,92,male,39786,9z5P-pz97Ho,30,"male speech, man speaking",train,9z5P-pz97Ho_000030,1,val,0.6152
+125718,435400,92,male,87,-0NxpZlO348,30,"male speech, man speaking",train,-0NxpZlO348_000030,1,val,0.3841
+412604,424108,92,male,33935,8A27nWeMxSM,30,"male speech, man speaking",train,8A27nWeMxSM_000030,1,val,0.6505
+100306,430905,92,male,145865,h4v7rSwGHqQ,212,male singing,train,h4v7rSwGHqQ_000212,1,val,0.6755
+45976,422919,92,male,50835,DC2vAS8zMy0,30,"male speech, man speaking",train,DC2vAS8zMy0_000030,1,val,0.7079
+104510,2207333,92,male,38351,9Y3MMIzpfn4,30,"male speech, man speaking",train,9Y3MMIzpfn4_000030,1,val,0.4264
+75487,449477,92,male,14187,2bDqxE3h270,30,"male speech, man speaking",train,2bDqxE3h270_000030,1,val,0.4267
+116334,473242,92,male,39149,9mQAbFPb3ZQ,30,"male speech, man speaking",train,9mQAbFPb3ZQ_000030,1,val,0.3212
+328654,464226,92,male,168030,oSd6oJfiUFE,50,male singing,train,oSd6oJfiUFE_000050,1,val,0.4366
+2400,187042,92,male,189173,wdR5VHwYsvI,30,male singing,train,wdR5VHwYsvI_000030,1,val,0.3517
+106419,424780,92,male,49474,CnFNmem0Apo,30,"male speech, man speaking",train,CnFNmem0Apo_000030,1,val,0.4967
+32722,453313,92,male,11628,1xHj4slsD3c,30,male singing,train,1xHj4slsD3c_000030,1,val,0.5457
+64111,2166981,92,male,5182,0G2NsQNup50,30,male singing,train,0G2NsQNup50_000030,1,val,0.7448
+129007,192536,92,male,13593,2TbkILZrfLI,30,male singing,train,2TbkILZrfLI_000030,1,val,0.4068
+27282,484026,92,male,21502,4_lmJ5U3Q4c,30,male singing,train,4_lmJ5U3Q4c_000030,1,val,0.5613
+104817,2198552,92,male,523,-6v-lqRcpgE,30,male singing,train,-6v-lqRcpgE_000030,1,val,0.5205
+39680,470545,92,male,115157,Y-wNLAk1uAU,200,male singing,train,Y-wNLAk1uAU_000200,1,val,0.4615
+126613,196295,92,male,35289,8_Da6j2HnLM,30,"male speech, man speaking",train,8_Da6j2HnLM_000030,1,val,0.6098
+82246,187212,92,male,44528,BL5mZT_16-Q,30,"male speech, man speaking",train,BL5mZT_16-Q_000030,1,val,0.6722
+10138,228945,92,male,15418,2xeapoJ53GE,30,male singing,train,2xeapoJ53GE_000030,1,val,0.4909
+33901,454858,92,male,5706,0PBX4Hh3GEQ,9,"male speech, man speaking",train,0PBX4Hh3GEQ_000009,1,val,0.3361
+335859,452370,92,male,186202,vPQmjpxDeEg,100,male singing,train,vPQmjpxDeEg_000100,1,val,0.4323
+401260,475418,92,male,55201,ERktJImUbI0,30,"male speech, man speaking",train,ERktJImUbI0_000030,1,val,0.3979
+65509,210584,92,male,10045,1XU1bh62Wzg,30,male singing,train,1XU1bh62Wzg_000030,1,val,0.4492
+59442,2157080,92,male,168951,olZa2vOpbD4,110,"male speech, man speaking",train,olZa2vOpbD4_000110,1,val,0.7534
+379586,487369,92,male,40981,AJbfrlvn5nA,533,male singing,train,AJbfrlvn5nA_000533,1,val,0.5352
+107169,426770,92,male,9572,1PZzRz6Mcpk,30,male singing,train,1PZzRz6Mcpk_000030,1,val,0.4008
+71155,463252,92,male,48763,CaeMb35PVeI,30,"male speech, man speaking",train,CaeMb35PVeI_000030,1,val,0.4581
+340069,446337,92,male,99597,Slf4vZ8EVxo,185,male singing,train,Slf4vZ8EVxo_000185,1,val,0.4046
+43893,2150801,92,male,77503,LRvmSJE8nDg,100,"male speech, man speaking",train,LRvmSJE8nDg_000100,1,val,0.6571
+90067,492515,92,male,144671,ggxUVGUzzn4,38,male singing,train,ggxUVGUzzn4_000038,1,val,0.6508
+133576,461670,92,male,32204,7cbDieK6Qjg,30,"male speech, man speaking",train,7cbDieK6Qjg_000030,1,val,0.6386
+11449,441049,92,male,53218,DrlTDDk5n-U,370,male singing,train,DrlTDDk5n-U_000370,1,val,0.5142
+143120,448382,92,male,21759,4eBE0LLVVT4,450,"male speech, man speaking",train,4eBE0LLVVT4_000450,1,val,0.4089
+98179,223068,92,male,119846,ZWnxnTZMRSM,30,"male speech, man speaking",train,ZWnxnTZMRSM_000030,1,val,0.5025
+92768,450011,92,male,160701,m-NpPmAkncw,30,male singing,train,m-NpPmAkncw_000030,1,val,0.6246
+424544,421716,92,male,5876,0SKchbYpXzA,30,"male speech, man speaking",train,0SKchbYpXzA_000030,1,val,0.4256
+67269,196413,92,male,9880,1V0Yoxn9Aa8,30,"male speech, man speaking",train,1V0Yoxn9Aa8_000030,1,val,0.3858
+410960,475068,92,male,10543,1eiztXZvY_0,0,male singing,train,1eiztXZvY_0_000000,1,val,0.3119
+359126,438567,92,male,16535,3DqgHUuPyX4,30,male singing,train,3DqgHUuPyX4_000030,1,val,0.4273
+67792,423384,92,male,17924,3a6oswMIzQ0,30,male singing,train,3a6oswMIzQ0_000030,1,val,0.4607
+347354,492948,92,male,59599,FozWTxcEeS8,180,"male speech, man speaking",train,FozWTxcEeS8_000180,1,val,0.4396
+8468,475784,92,male,26002,5quikF15dvc,30,male singing,train,5quikF15dvc_000030,1,val,0.2722
+126263,1712091,92,male,69489,IuGJjrZ5Oh8,80,male singing,train,IuGJjrZ5Oh8_000080,1,val,0.4617
+35884,2160962,92,male,23853,5EkgOiOGytY,30,"male speech, man speaking",train,5EkgOiOGytY_000030,1,val,0.5914
+310705,421887,92,male,48828,CbzPomBXoaU,30,"male speech, man speaking",train,CbzPomBXoaU_000030,1,val,0.5248
+114917,455391,92,male,59713,FrsJD7cJkWs,70,male singing,train,FrsJD7cJkWs_000070,1,val,0.6653
+42620,458440,92,male,23689,5Bsk3rdszgE,30,"male speech, man speaking",train,5Bsk3rdszgE_000030,1,val,0.3867
+397205,2154884,92,male,58273,FOTk7wukpBw,90,"male speech, man speaking",train,FOTk7wukpBw_000090,1,val,0.4187
+405499,445297,92,male,20493,4IHO_uUnYHs,30,male singing,train,4IHO_uUnYHs_000030,1,val,0.4907
+34056,502867,92,male,17422,3T0g5wI0ZsY,4,"male speech, man speaking",train,3T0g5wI0ZsY_000004,1,val,0.7245
+58296,192394,92,male,15358,2wVeUAYPTps,30,male singing,train,2wVeUAYPTps_000030,1,val,0.6618
+129563,464849,92,male,4537,05C2ZS6Ngt0,30,"male speech, man speaking",train,05C2ZS6Ngt0_000030,1,val,0.879
+86655,438775,92,male,26494,6-6giY91190,30,"male speech, man speaking",train,6-6giY91190_000030,1,val,0.5944
+120037,458494,92,male,45946,Bl0dkxr80zE,30,"male speech, man speaking",train,Bl0dkxr80zE_000030,1,val,0.2742
+60567,488651,92,male,6466,0a9vhajV3CY,30,male singing,train,0a9vhajV3CY_000030,1,val,0.5118
+93106,193864,92,male,2998,-ioDTBNcu94,30,"male speech, man speaking",train,-ioDTBNcu94_000030,1,val,0.6675
+124197,1221433,92,male,38219,9VCr4YB4D6Q,30,"male speech, man speaking",train,9VCr4YB4D6Q_000030,1,val,0.5218
+130513,475995,92,male,26434,5z1n-5R4Zko,30,male singing,train,5z1n-5R4Zko_000030,1,val,0.6884
+50767,461596,92,male,186659,vdgz7df2ttI,24,"male speech, man speaking",train,vdgz7df2ttI_000024,1,val,0.7968
+386707,427202,92,male,104518,URs0vdqDhok,90,male singing,train,URs0vdqDhok_000090,1,val,0.3002
+354500,425543,92,male,112617,XBAIYAMgFNk,290,"male speech, man speaking",train,XBAIYAMgFNk_000290,1,val,0.3995
+95273,467596,92,male,48851,CcRo5lYPyuU,30,"male speech, man speaking",train,CcRo5lYPyuU_000030,1,val,0.6729
+131661,457716,92,male,18417,3ibCDCnNuvI,30,male singing,train,3ibCDCnNuvI_000030,1,val,0.4191
+426631,468031,92,male,11461,1uRaHWLLbxE,30,male singing,train,1uRaHWLLbxE_000030,1,val,0.6754
+406013,196054,92,male,13563,2T9gchwPqAY,30,male singing,train,2T9gchwPqAY_000030,1,val,0.7195
+78062,467736,92,male,35155,8XUTQBmq1tA,30,"male speech, man speaking",train,8XUTQBmq1tA_000030,1,val,0.4767
+12085,195494,92,male,31040,7H0Bh9bz8ac,30,male singing,train,7H0Bh9bz8ac_000030,1,val,0.6172
+34333,438669,92,male,10237,1_U5kef5I0w,30,"male speech, man speaking",train,1_U5kef5I0w_000030,1,val,0.5181
+330208,442918,92,male,131685,cP7tvSry4wc,10,"male speech, man speaking",train,cP7tvSry4wc_000010,1,val,0.4478
+80821,187866,92,male,80556,MQvVXJubm5I,30,"male speech, man speaking",train,MQvVXJubm5I_000030,1,val,0.3778
+93851,488703,92,male,4724,07wjBg6ZQEI,30,male singing,train,07wjBg6ZQEI_000030,1,val,0.5771
+317990,473780,92,male,151821,j3E7fKz-k4c,350,"male speech, man speaking",train,j3E7fKz-k4c_000350,1,val,0.1516
+72525,496799,92,male,50764,DAu-7TnQyGk,30,"male speech, man speaking",train,DAu-7TnQyGk_000030,1,val,0.4788
+83654,518695,92,male,45253,BZP6SNvkrD0,30,"male speech, man speaking",train,BZP6SNvkrD0_000030,1,val,0.5143
+30707,214249,92,male,194751,yVuRaF_LlqU,30,male singing,train,yVuRaF_LlqU_000030,1,val,0.4105
+355741,2151414,92,male,10566,1exznPFfPrk,30,male singing,train,1exznPFfPrk_000030,1,val,0.5012
+119169,207859,92,male,26504,6-J_cyl6Kbw,30,male singing,train,6-J_cyl6Kbw_000030,1,val,0.21
+378922,2151030,92,male,31895,7XnQrUcNCYY,30,male singing,train,7XnQrUcNCYY_000030,1,val,0.5653
+14591,441123,92,male,4246,01_sfLC74xs,30,"male speech, man speaking",train,01_sfLC74xs_000030,1,val,0.61
+348290,184794,92,male,111362,WltxgXnmlro,30,male singing,train,WltxgXnmlro_000030,1,val,0.7686
+125208,1210368,92,male,75578,Kp3uQj5mavA,30,male singing,train,Kp3uQj5mavA_000030,1,val,0.5793
+116356,433205,92,male,62675,Gnh4Lx9_9EI,320,"male speech, man speaking",train,Gnh4Lx9_9EI_000320,1,val,0.5524
+378198,195794,92,male,28081,6RSt4951TZM,30,male singing,train,6RSt4951TZM_000030,1,val,0.2326
+294,470246,92,male,31081,7HtNNoUjz2A,30,"male speech, man speaking",train,7HtNNoUjz2A_000030,1,val,0.2425
+45148,502451,92,male,33543,83ZAteBF-iY,30,"male speech, man speaking",train,83ZAteBF-iY_000030,1,val,0.5143
+366659,514697,92,male,178624,s93FlqtdvmE,270,male singing,train,s93FlqtdvmE_000270,1,val,0.2724
+333182,428398,92,male,40061,A3QNR7PTKaQ,30,"male speech, man speaking",train,A3QNR7PTKaQ_000030,1,val,0.3575
+80165,468506,92,male,10710,1hGMpvwhVCc,60,male singing,train,1hGMpvwhVCc_000060,1,val,0.4481
+107701,560715,92,male,8413,15u2AQE0CM0,30,"male speech, man speaking",train,15u2AQE0CM0_000030,1,val,0.4246
+294639,449019,92,male,55807,EdM3N_GRo1s,9,"male speech, man speaking",train,EdM3N_GRo1s_000009,1,val,0.6817
+68689,435068,92,male,162306,mXLJSmGiLKI,280,male singing,train,mXLJSmGiLKI_000280,1,val,0.541
+52870,466767,92,male,17845,3ZdNXWOpT0w,30,male singing,train,3ZdNXWOpT0w_000030,1,val,0.4054
+92340,448576,92,male,26986,66hA8QgfM3U,30,male singing,train,66hA8QgfM3U_000030,1,val,0.5289
+85398,2155563,92,male,35889,8l8H7qcRJJs,30,"male speech, man speaking",train,8l8H7qcRJJs_000030,1,val,0.6071
+12916,514799,92,male,37987,9QzkyMR-b2U,30,"male speech, man speaking",train,9QzkyMR-b2U_000030,1,val,0.5378
+18358,2157234,92,male,18551,3lKaSfWtAko,30,"male speech, man speaking",train,3lKaSfWtAko_000030,1,val,0.542
+76619,1216133,92,male,6443,0_hLJXRNGCc,30,male singing,train,0_hLJXRNGCc_000030,1,val,0.9174
+434828,496372,92,male,190356,x10WoHLPwkI,400,"male speech, man speaking",train,x10WoHLPwkI_000400,1,val,0.4835
+143989,455054,92,male,181009,tF8mwwe9DNU,80,male singing,train,tF8mwwe9DNU_000080,1,val,0.6498
+364994,478557,92,male,61227,GMNJCJ0ykfc,50,male singing,train,GMNJCJ0ykfc_000050,1,val,0.5445
+6380,429894,92,male,3283,-nEg1olBLcw,30,male singing,train,-nEg1olBLcw_000030,1,val,0.2761
+60132,431187,92,male,24769,5WOdxndYg5M,30,male singing,train,5WOdxndYg5M_000030,1,val,0.5801
+304031,506444,92,male,17123,3NYp1ocTkFo,30,"male speech, man speaking",train,3NYp1ocTkFo_000030,1,val,0.5082
+83672,471792,92,male,31337,7N9KdQE6HB0,30,"male speech, man speaking",train,7N9KdQE6HB0_000030,1,val,0.6188
+93670,464047,92,male,2524,-bK6zHrlQjw,30,"male speech, man speaking",train,-bK6zHrlQjw_000030,1,val,0.5074
+64121,223245,92,male,1879,-SjeR8ETXXc,21,male singing,train,-SjeR8ETXXc_000021,1,val,0.5162
+24457,502941,92,male,117199,YeFzi146mJ0,36,male singing,train,YeFzi146mJ0_000036,1,val,0.7486
+393649,513774,92,male,7021,0j28DuADPxc,30,male singing,train,0j28DuADPxc_000030,1,val,0.3898
+93139,437470,93,female,24190,5L48ZaGOi8Y,30,female singing,train,5L48ZaGOi8Y_000030,1,val,0.8572
+42756,499231,93,female,36117,8pv_bI-yCJQ,30,female singing,train,8pv_bI-yCJQ_000030,1,val,0.6037
+6578,478108,93,female,9040,1GXWl8AklkE,30,female singing,train,1GXWl8AklkE_000030,1,val,0.3795
+75187,471861,93,female,9765,1T-F-GRM4W4,30,"female speech, woman speaking",train,1T-F-GRM4W4_000030,1,val,0.447
+454436,444099,93,female,179576,sZYmtmaqttg,20,female singing,train,sZYmtmaqttg_000020,1,val,0.4257
+538574,473689,93,female,108945,VzkIyHr4ToY,70,"female speech, woman speaking",train,VzkIyHr4ToY_000070,1,val,0.4041
+24788,186783,93,female,1661,-OtbfS_JWn4,30,female singing,train,-OtbfS_JWn4_000030,1,val,0.1682
+332434,183406,93,female,24809,5WvUA7uajJU,30,female singing,train,5WvUA7uajJU_000030,1,val,0.2799
+354685,422995,93,female,126732,alIVv081LtI,30,"female speech, woman speaking",train,alIVv081LtI_000030,1,val,0.2248
+549171,1233311,93,female,15282,2vN77gHhWAA,10,"female speech, woman speaking",train,2vN77gHhWAA_000010,1,val,0.4197
+561484,1250492,93,female,20394,4GCcBhjeI7E,30,female singing,train,4GCcBhjeI7E_000030,1,val,0.4408
+114316,454306,93,female,19575,42WpyBfA5Bk,30,"female speech, woman speaking",train,42WpyBfA5Bk_000030,1,val,0.3372
+135524,458453,93,female,7833,0x7-rRxJhCw,30,female singing,train,0x7-rRxJhCw_000030,1,val,0.6734
+11181,521838,93,female,20628,4KuwZx9wLm0,12,female singing,train,4KuwZx9wLm0_000012,1,val,0.2495
+95595,427044,93,female,91269,PyJfKC6enl0,50,female singing,train,PyJfKC6enl0_000050,1,val,0.7054
+50740,2191082,93,female,153183,jY-BOMT_jrg,260,"female speech, woman speaking",train,jY-BOMT_jrg_000260,1,val,0.5147
+553100,428138,93,female,87677,OnemOYC9Nws,170,"female speech, woman speaking",train,OnemOYC9Nws_000170,1,val,0.4068
+456572,493303,93,female,1896,-T06kz4MI20,30,female singing,train,-T06kz4MI20_000030,1,val,0.3245
+466267,444202,93,female,102455,TkE2IW39yz0,80,"female speech, woman speaking",train,TkE2IW39yz0_000080,1,val,0.6224
+372405,451450,93,female,545,-7RYSjOitGI,30,female singing,train,-7RYSjOitGI_000030,1,val,0.7125
+317407,189542,93,female,55273,ETQVt8auIsk,30,"female speech, woman speaking",train,ETQVt8auIsk_000030,1,val,0.4572
+334410,438277,93,female,133799,d7L3TY8FmC0,70,female singing,train,d7L3TY8FmC0_000070,1,val,0.4638
+42042,1740492,93,female,163700,mzn3hiem4gQ,30,female singing,train,mzn3hiem4gQ_000030,1,val,0.4082
+438103,217213,93,female,6980,0iOpPgOAKi4,30,female singing,train,0iOpPgOAKi4_000030,1,val,0.5925
+387408,431122,93,female,19709,457yRHL0f2E,30,female singing,train,457yRHL0f2E_000030,1,val,0.4279
+396868,1713942,93,female,196050,ywK3OaJQbr0,584,"female speech, woman speaking",train,ywK3OaJQbr0_000584,1,val,0.4826
+521416,463038,93,female,61762,GWymNAjnISU,380,"female speech, woman speaking",train,GWymNAjnISU_000380,1,val,0.7365
+545735,437867,93,female,157374,kvc_A72w4S4,60,"female speech, woman speaking",train,kvc_A72w4S4_000060,1,val,0.743
+401196,184846,93,female,55317,EUIfNA0-bn8,30,"female speech, woman speaking",train,EUIfNA0-bn8_000030,1,val,0.4561
+380609,435673,93,female,45629,BfTI5FrSh-g,30,"female speech, woman speaking",train,BfTI5FrSh-g_000030,1,val,0.5202
+92910,442533,93,female,15225,2uNz8CePpg8,30,female singing,train,2uNz8CePpg8_000030,1,val,0.4616
+489463,467494,93,female,83,-0KgYgXKFXs,30,female singing,train,-0KgYgXKFXs_000030,1,val,0.5255
+373500,503051,93,female,12924,2IKRC_RZQsE,30,female singing,train,2IKRC_RZQsE_000030,1,val,0.4616
+502318,206863,93,female,2194,-XU4IWPlqOA,460,"female speech, woman speaking",train,-XU4IWPlqOA_000460,1,val,0.4786
+433924,445443,93,female,22053,4jk63c84kr0,130,"female speech, woman speaking",train,4jk63c84kr0_000130,1,val,0.4451
+404131,433369,93,female,109628,WDHOU69BIwM,20,"female speech, woman speaking",train,WDHOU69BIwM_000020,1,val,0.4645
+23134,183298,93,female,3999,-zJOSK6_Djg,410,"female speech, woman speaking",train,-zJOSK6_Djg_000410,1,val,0.5902
+320763,430749,93,female,7423,0qFACVX__4c,30,female singing,train,0qFACVX__4c_000030,1,val,0.3606
+440340,446974,93,female,69645,IxtjeENm0js,30,"female speech, woman speaking",train,IxtjeENm0js_000030,1,val,0.6051
+8114,199065,93,female,55191,ERZAEDpbHVo,30,"female speech, woman speaking",train,ERZAEDpbHVo_000030,1,val,0.5027
+124703,506158,93,female,30667,7A-onAKQBtE,30,female singing,train,7A-onAKQBtE_000030,1,val,0.3118
+3197,198188,93,female,190222,wz_toK8pBkw,313,female singing,train,wz_toK8pBkw_000313,1,val,0.6534
+143959,421338,93,female,35558,8dpKnu4fk40,30,"female speech, woman speaking",train,8dpKnu4fk40_000030,1,val,0.5246
+326021,455519,93,female,123815,_qKofVJp9g4,350,"female speech, woman speaking",train,_qKofVJp9g4_000350,1,val,0.7772
+98127,445362,93,female,24238,5MMHP7mIqs4,30,female singing,train,5MMHP7mIqs4_000030,1,val,0.6507
+448303,477651,93,female,1891,-Stm1mHROCY,110,"female speech, woman speaking",train,-Stm1mHROCY_000110,1,val,0.5092
+459110,445638,93,female,138961,epk63lkjwh8,20,"female speech, woman speaking",train,epk63lkjwh8_000020,1,val,0.3189
+88208,437320,93,female,166892,o3HFKX_uV38,110,"female speech, woman speaking",train,o3HFKX_uV38_000110,1,val,0.431
+22193,1207099,93,female,31665,7T7DRCRCiuQ,130,"female speech, woman speaking",train,7T7DRCRCiuQ_000130,1,val,0.3765
+352211,506714,93,female,27297,6CB79qSX5oI,30,"female speech, woman speaking",train,6CB79qSX5oI_000030,1,val,0.519
+450314,1218625,93,female,29217,6lPD13RmAsk,30,female singing,train,6lPD13RmAsk_000030,1,val,0.6602
+499268,421564,93,female,5581,0NOfMOlyvlM,30,"female speech, woman speaking",train,0NOfMOlyvlM_000030,1,val,0.3587
+416767,435085,93,female,15065,2rjkM_UZ0Q4,30,"female speech, woman speaking",train,2rjkM_UZ0Q4_000030,1,val,0.3608
+570890,518826,93,female,749,-AWQf-Q8j2k,30,"female speech, woman speaking",train,-AWQf-Q8j2k_000030,1,val,0.3883
+562485,1292836,93,female,427,-5F19pIqURQ,30,female singing,train,-5F19pIqURQ_000030,1,val,0.302
+440092,499148,93,female,11193,1pJCc1P0csA,30,female singing,train,1pJCc1P0csA_000030,1,val,0.4136
+15994,191978,93,female,112986,XIw_e2B0AbE,38,female singing,train,XIw_e2B0AbE_000038,1,val,0.5208
+545582,1279305,93,female,138735,elYlu5ZmgZA,290,"female speech, woman speaking",train,elYlu5ZmgZA_000290,1,val,0.486
+532358,436734,93,female,64591,HQQcYFWOsnU,10,"female speech, woman speaking",train,HQQcYFWOsnU_000010,1,val,0.7808
+447913,1237092,93,female,12107,2489JjNIqyA,252,"female speech, woman speaking",train,2489JjNIqyA_000252,1,val,0.4682
+101401,462972,93,female,12771,2Fr1AKOjcEY,30,female singing,train,2Fr1AKOjcEY_000030,1,val,0.5264
+6520,434173,93,female,36661,90ugCL2l_uA,460,female singing,train,90ugCL2l_uA_000460,1,val,0.6416
+426841,479346,93,female,175815,r8sBkQ984FA,203,female singing,train,r8sBkQ984FA_000203,1,val,0.3409
+12079,193607,93,female,129137,bXZTIr5GCmo,280,female singing,train,bXZTIr5GCmo_000280,1,val,0.6731
+98405,428675,93,female,55623,E_m_hNKUc-Q,30,"female speech, woman speaking",train,E_m_hNKUc-Q_000030,1,val,0.7572
+578308,460680,93,female,147648,hewWv0Fw9UI,70,"female speech, woman speaking",train,hewWv0Fw9UI_000070,1,val,0.7171
+118347,479441,93,female,12947,2IkN3GyRhRA,30,female singing,train,2IkN3GyRhRA_000030,1,val,0.4068
+116861,195837,93,female,98517,SPBgSTN8LXo,60,"female speech, woman speaking",train,SPBgSTN8LXo_000060,1,val,0.4063
+572090,437992,93,female,9237,1KX_QraG5lY,30,female singing,train,1KX_QraG5lY_000030,1,val,0.513
+132430,2191304,93,female,31193,7KHEyLA1PEM,30,female singing,train,7KHEyLA1PEM_000030,1,val,0.4426
+357837,487118,93,female,44233,BEzXnDnFjy8,30,"female speech, woman speaking",train,BEzXnDnFjy8_000030,1,val,0.6116
+126625,203424,93,female,43425,B0cyJgzkB6w,40,"female speech, woman speaking",train,B0cyJgzkB6w_000040,1,val,0.4231
+517760,475006,93,female,106824,VE1VNXcW1qc,90,female singing,train,VE1VNXcW1qc_000090,1,val,0.366
+65271,481640,93,female,46386,Bt_nfD_TvcU,30,"female speech, woman speaking",train,Bt_nfD_TvcU_000030,1,val,0.4349
+494811,421392,93,female,5551,0Msrgi5zP78,30,"female speech, woman speaking",train,0Msrgi5zP78_000030,1,val,0.5383
+449904,210003,93,female,22872,4z9OUpk9j5I,300,"female speech, woman speaking",train,4z9OUpk9j5I_000300,1,val,0.502
+127076,485921,93,female,136081,ds5m2-nRB5o,50,female singing,train,ds5m2-nRB5o_000050,1,val,0.2711
+30034,1272138,93,female,17698,3XM7E-rWgqs,30,female singing,train,3XM7E-rWgqs_000030,1,val,0.4523
+143170,469644,93,female,97434,S0Yjf0H1U2w,30,"female speech, woman speaking",train,S0Yjf0H1U2w_000030,1,val,0.9093
+48408,447238,93,female,54586,EFkGl4bknLE,30,"female speech, woman speaking",train,EFkGl4bknLE_000030,1,val,0.3021
+39080,507873,93,female,60870,GEx11PaDZZs,130,"female speech, woman speaking",train,GEx11PaDZZs_000130,1,val,0.4279
+501056,445178,93,female,76765,LCn_F3r10cM,21,"female speech, woman speaking",train,LCn_F3r10cM_000021,1,val,0.4451
+59906,454687,93,female,28918,6flQ8p3-SGs,30,female singing,train,6flQ8p3-SGs_000030,1,val,0.443
+441995,451360,93,female,5486,0LlyntVu6ZA,30,female singing,train,0LlyntVu6ZA_000030,1,val,0.4507
+15600,489846,93,female,1662,-OuLM2izvUM,50,female singing,train,-OuLM2izvUM_000050,1,val,0.5242
+308257,424324,93,female,75926,KwAYH7iZdKI,70,"female speech, woman speaking",train,KwAYH7iZdKI_000070,1,val,0.4437
+575133,2166340,93,female,195924,ytwrsAhwcHY,160,"female speech, woman speaking",train,ytwrsAhwcHY_000160,1,val,0.2681
+39267,510195,93,female,99487,Sinqy38RvbE,0,"female speech, woman speaking",train,Sinqy38RvbE_000000,1,val,0.3712
+465605,463986,93,female,44036,BBh2ZczzMiE,310,"female speech, woman speaking",train,BBh2ZczzMiE_000310,1,val,0.3611
+501575,438723,93,female,25772,5mD5CfFBcTM,30,"female speech, woman speaking",train,5mD5CfFBcTM_000030,1,val,0.664
+460052,444062,93,female,25779,5mJjgRJVV5Y,30,female singing,train,5mJjgRJVV5Y_000030,1,val,0.5266
+105310,465298,93,female,1765,-Qo6QJo_tJA,30,"female speech, woman speaking",train,-Qo6QJo_tJA_000030,1,val,0.5845
+114169,466204,93,female,24801,5WqGDXI50u4,30,female singing,train,5WqGDXI50u4_000030,1,val,0.4579
+316490,436442,93,female,107584,VVNqt-ppNwM,220,female singing,train,VVNqt-ppNwM_000220,1,val,0.5161
+51342,188433,93,female,22609,4uCT8NgRUtI,30,female singing,train,4uCT8NgRUtI_000030,1,val,0.8553
+118736,424295,93,female,46358,BsvJyNledTM,30,"female speech, woman speaking",train,BsvJyNledTM_000030,1,val,0.6028
+455554,469730,93,female,27325,6CT4WLbGmc4,30,"female speech, woman speaking",train,6CT4WLbGmc4_000030,1,val,0.5706
+428718,446772,93,female,31233,7L6q0DBnm0Y,30,"female speech, woman speaking",train,7L6q0DBnm0Y_000030,1,val,0.4386
+575361,554966,93,female,18595,3mDLesrGtf0,30,"female speech, woman speaking",train,3mDLesrGtf0_000030,1,val,0.3381
+8991,457637,93,female,120881,ZrmNqUVFkd8,60,"female speech, woman speaking",train,ZrmNqUVFkd8_000060,1,val,0.3676
+47935,1202080,93,female,37786,9MIy64xih0c,30,"female speech, woman speaking",train,9MIy64xih0c_000030,1,val,0.3557
+302903,476282,93,female,38595,9bimA8d3pHA,30,"female speech, woman speaking",train,9bimA8d3pHA_000030,1,val,0.5816
+574461,230843,93,female,15866,33WKzAODXYQ,30,"female speech, woman speaking",train,33WKzAODXYQ_000030,1,val,0.4947
+490099,185847,93,female,6070,0Vnc4js72PY,28,female singing,train,0Vnc4js72PY_000028,1,val,0.4705
+67248,1709167,93,female,2355,-ZgzhlCiE5M,30,female singing,train,-ZgzhlCiE5M_000030,1,val,0.6701
+300881,432997,93,female,58355,FQOEFL6kP9w,40,"female speech, woman speaking",train,FQOEFL6kP9w_000040,1,val,0.7184
+130432,430707,93,female,20771,4NV9qjhae3E,30,"female speech, woman speaking",train,4NV9qjhae3E_000030,1,val,0.4094
+520554,480578,93,female,68030,IS2_K1JegaQ,320,"female speech, woman speaking",train,IS2_K1JegaQ_000320,1,val,0.5803
+50988,448309,93,female,7358,0pQ6KjbWlkU,30,female singing,train,0pQ6KjbWlkU_000030,1,val,0.7233
+114158,456142,93,female,11504,1uuatgLbeEE,30,female singing,train,1uuatgLbeEE_000030,1,val,0.449
+29320,512296,93,female,27445,6EckDSXOPyw,30,female singing,train,6EckDSXOPyw_000030,1,val,0.4494
+448507,197800,93,female,22233,4mtj8-D05TI,30,female singing,train,4mtj8-D05TI_000030,1,val,0.7235
+470471,188550,93,female,6790,0evPDhk7P-M,380,"female speech, woman speaking",train,0evPDhk7P-M_000380,1,val,0.1871
+379180,468837,93,female,5737,0Pk1P4nGcKA,30,female singing,train,0Pk1P4nGcKA_000030,1,val,0.5814
+46419,496166,93,female,21659,4cJTY4cHxk0,30,"female speech, woman speaking",train,4cJTY4cHxk0_000030,1,val,0.2196
+347256,488338,93,female,3301,-nYrF9__WWA,30,female singing,train,-nYrF9__WWA_000030,1,val,0.3948
+498114,421575,93,female,31226,7Kz_3O5q-Ew,30,female singing,train,7Kz_3O5q-Ew_000030,1,val,0.3703
+350701,203009,93,female,6756,0eT-7XFRwLE,30,female singing,train,0eT-7XFRwLE_000030,1,val,0.2908
+494341,450036,93,female,24036,5ILkgEPCZ2w,30,"female speech, woman speaking",train,5ILkgEPCZ2w_000030,1,val,0.4734
+310442,210196,93,female,6619,0cAoh844DeM,30,female singing,train,0cAoh844DeM_000030,1,val,0.4959
+31282,221332,93,female,9732,1SEN5deyHys,130,"female speech, woman speaking",train,1SEN5deyHys_000130,1,val,0.4663
+141153,449409,93,female,26096,5s_QxqlevL8,30,female singing,train,5s_QxqlevL8_000030,1,val,0.5796
+27792,195396,93,female,22582,4tYg5yxFdPk,30,female singing,train,4tYg5yxFdPk_000030,1,val,0.5954
+511066,452033,93,female,3172,-lZXdiEghz0,30,"female speech, woman speaking",train,-lZXdiEghz0_000030,1,val,0.7948
+517967,2157944,93,female,162054,mS9xiEJ2Mvg,130,"female speech, woman speaking",train,mS9xiEJ2Mvg_000130,1,val,0.5292
+439339,465937,93,female,27565,6GhCeRViQ58,30,female singing,train,6GhCeRViQ58_000030,1,val,0.4745
+128008,455904,93,female,47844,CJyJ6rnaAFk,50,"female speech, woman speaking",train,CJyJ6rnaAFk_000050,1,val,0.6302
+69578,2205669,93,female,37279,9CTWiy3_nmk,50,"female speech, woman speaking",train,9CTWiy3_nmk_000050,1,val,0.5432
+532137,2151819,93,female,9414,1NLMNEzsCrk,30,female singing,train,1NLMNEzsCrk_000030,1,val,0.4879
+328818,2155927,93,female,20844,4OuSOA2k_ks,30,"female speech, woman speaking",train,4OuSOA2k_ks_000030,1,val,0.4924
+28518,430350,93,female,130635,c2Sbhv-2C1Y,10,"female speech, woman speaking",train,c2Sbhv-2C1Y_000010,1,val,0.5024
+27570,1714722,93,female,5144,0FCCI4eXR0M,30,female singing,train,0FCCI4eXR0M_000030,1,val,0.6091
+53351,428836,93,female,93828,Qq_pCHSBTrc,110,"female speech, woman speaking",train,Qq_pCHSBTrc_000110,1,val,0.4701
+502827,473334,93,female,197791,zXe1qwvcJxU,320,"female speech, woman speaking",train,zXe1qwvcJxU_000320,1,val,0.5023
+490523,506521,93,female,5601,0NdIc2geEW0,30,"female speech, woman speaking",train,0NdIc2geEW0_000030,1,val,0.4586
+40446,1253192,93,female,29688,6uoZVcnfW0w,30,female singing,train,6uoZVcnfW0w_000030,1,val,0.4746
+10969,491673,93,female,30320,74oj5EwbWGo,30,female singing,train,74oj5EwbWGo_000030,1,val,0.3312
+70156,426091,93,female,50030,CxVSp_s0n2c,442,"female speech, woman speaking",train,CxVSp_s0n2c_000442,1,val,0.7654
+60569,432209,93,female,30848,7DGv52Lph_c,30,female singing,train,7DGv52Lph_c_000030,1,val,0.7021
+97362,206385,93,female,16022,35X12m776ds,30,"female speech, woman speaking",train,35X12m776ds_000030,1,val,0.8769
+522418,455475,93,female,19831,4767x8oYQ2Q,30,female singing,train,4767x8oYQ2Q_000030,1,val,0.8734
+45099,212563,93,female,18701,3oH3WZDgF8s,30,female singing,train,3oH3WZDgF8s_000030,1,val,0.8369
+25864,423385,93,female,8862,1DdGJjLIDCc,30,"female speech, woman speaking",train,1DdGJjLIDCc_000030,1,val,0.5963
+405931,472366,93,female,122447,_ONjC3LJuRM,240,"female speech, woman speaking",train,_ONjC3LJuRM_000240,1,val,0.7533
+44774,507162,93,female,113207,XNC9atNw-aE,70,female singing,train,XNC9atNw-aE_000070,1,val,0.8337
+6662,475531,93,female,117916,YuEr4M-0pfo,290,"female speech, woman speaking",train,YuEr4M-0pfo_000290,1,val,0.5576
+579716,442251,93,female,79696,M8t3M3tcl40,230,"female speech, woman speaking",train,M8t3M3tcl40_000230,1,val,0.5934
+550392,466900,93,female,146436,hH1MUZyJMsI,160,"female speech, woman speaking",train,hH1MUZyJMsI_000160,1,val,0.3741
+341413,487100,93,female,12662,2Df2DRLYFgA,30,"female speech, woman speaking",train,2Df2DRLYFgA_000030,1,val,0.6247
+522309,186150,93,female,21362,4Y73lOcmPU0,30,female singing,train,4Y73lOcmPU0_000030,1,val,0.2806
+48674,499302,93,female,20247,4DVEXFloV-w,30,female singing,train,4DVEXFloV-w_000030,1,val,0.5376
+303137,488192,93,female,36367,8v_4O44sfjM,90,female singing,train,8v_4O44sfjM_000090,1,val,0.5035
+475271,493140,93,female,189136,wcb_jhuxXUU,140,female singing,train,wcb_jhuxXUU_000140,1,val,0.5266
+460415,431095,93,female,173017,q9Yx9c8oNfU,100,"female speech, woman speaking",train,q9Yx9c8oNfU_000100,1,val,0.4797
+3915,432511,93,female,21360,4Y2P_sMaa_I,30,"female speech, woman speaking",train,4Y2P_sMaa_I_000030,1,val,0.6394
+96946,1721261,93,female,34866,8Ra_sGKxUdA,30,"female speech, woman speaking",train,8Ra_sGKxUdA_000030,1,val,0.6344
+523893,508644,93,female,16707,3GKNS1If92E,60,"female speech, woman speaking",train,3GKNS1If92E_000060,1,val,0.3284
+134772,430591,93,female,29168,6k_3ijkbzkk,30,"female speech, woman speaking",train,6k_3ijkbzkk_000030,1,val,0.5599
+473631,508011,93,female,15456,2yQDoz5u3d8,30,female singing,train,2yQDoz5u3d8_000030,1,val,0.5165
+398992,190544,93,female,115875,YEQIo87Dckg,80,"female speech, woman speaking",train,YEQIo87Dckg_000080,1,val,0.2278
+466533,440834,93,female,7593,0t3RXAuQEg4,30,female singing,train,0t3RXAuQEg4_000030,1,val,0.4693
+15586,449319,93,female,67983,IQny6DpIkNU,40,"female speech, woman speaking",train,IQny6DpIkNU_000040,1,val,0.661
+492478,207114,93,female,99178,SctUKzyNPVg,29,"female speech, woman speaking",train,SctUKzyNPVg_000029,1,val,0.7174
+474721,490815,93,female,11406,1tYCB-Z4yq4,30,female singing,train,1tYCB-Z4yq4_000030,1,val,0.2996
+134738,459201,93,female,73500,KARCYxU8Mqg,30,"female speech, woman speaking",train,KARCYxU8Mqg_000030,1,val,0.3683
+320660,201909,93,female,20798,4NwE7HO2cfA,30,female singing,train,4NwE7HO2cfA_000030,1,val,0.491
+549713,537647,93,female,9421,1NORY2Na-a8,30,"female speech, woman speaking",train,1NORY2Na-a8_000030,1,val,0.5253
+41105,452930,93,female,6990,0iY8WQZ81Lg,310,female singing,train,0iY8WQZ81Lg_000310,1,val,0.7661
+118278,502582,93,female,27463,6ErJXT2Ar2Q,30,female singing,train,6ErJXT2Ar2Q_000030,1,val,0.3623
+527691,452151,93,female,16668,3FijGsRh9p8,30,female singing,train,3FijGsRh9p8_000030,1,val,0.5204
+359589,447496,93,female,14365,2duVt8nj6ZA,30,"female speech, woman speaking",train,2duVt8nj6ZA_000030,1,val,0.3841
+10534,459476,93,female,129164,bYCABpFZdjU,30,female singing,train,bYCABpFZdjU_000030,1,val,0.66
+45487,466205,93,female,41511,ATUepOczDfg,30,"female speech, woman speaking",train,ATUepOczDfg_000030,1,val,0.3335
+500400,433077,93,female,36626,904n5J1F3Hk,30,"female speech, woman speaking",train,904n5J1F3Hk_000030,1,val,0.6187
+27417,2205843,93,female,34887,8Rvmjah-Rto,30,"female speech, woman speaking",train,8Rvmjah-Rto_000030,1,val,0.5092
+345286,497317,93,female,161637,mJFKyGAZlk8,70,female singing,train,mJFKyGAZlk8_000070,1,val,0.639
+552217,511186,93,female,7495,0rOymB-hgC4,30,"female speech, woman speaking",train,0rOymB-hgC4_000030,1,val,0.5212
+57995,431371,93,female,172139,prTen2OLJFY,30,female singing,train,prTen2OLJFY_000030,1,val,0.4474
+579468,483034,93,female,139433,ezrFZ8zBzTE,596,"female speech, woman speaking",train,ezrFZ8zBzTE_000596,1,val,0.5925
+44170,509535,93,female,3682,-uCaAAt8b8M,30,female singing,train,-uCaAAt8b8M_000030,1,val,0.4753
+465247,532473,93,female,17785,3Ylgx3hlRH4,30,female singing,train,3Ylgx3hlRH4_000030,1,val,0.4774
+292596,421926,93,female,7579,0sgyiwrRUaM,30,female singing,train,0sgyiwrRUaM_000030,1,val,0.229
+36282,478738,93,female,57481,F8Npom6Ygkg,20,"female speech, woman speaking",train,F8Npom6Ygkg_000020,1,val,0.3927
+5356,157214,5,airplane,138364,edc1J7HJCg8,130,airplane flyby,train,edc1J7HJCg8_000130,1,val,0.5847
+269103,157995,5,airplane,138623,eisk1CSIUK4,223,airplane flyby,train,eisk1CSIUK4_000223,1,val,0.39
+407972,156426,5,airplane,118394,Z2mo2GdC6nc,63,airplane,train,Z2mo2GdC6nc_000063,1,val,0.4732
+541327,161750,5,airplane,33148,7vahyY7NUV8,246,airplane,train,7vahyY7NUV8_000246,1,val,0.4695
+153008,158972,5,airplane,172126,pr9Ot9KGVLc,181,airplane flyby,train,pr9Ot9KGVLc_000181,1,val,0.5254
+156904,158701,5,airplane,4635,06T1OXnb36k,0,airplane flyby,train,06T1OXnb36k_000000,1,val,0.7337
+550979,1793398,5,airplane,180064,snMHDoaKPIY,57,airplane flyby,train,snMHDoaKPIY_000057,1,val,0.3269
+426118,159233,5,airplane,88545,P5soj7dvRZo,138,airplane flyby,train,P5soj7dvRZo_000138,1,val,0.6462
+427895,1364157,5,airplane,33149,7vahyY7NUV8,316,airplane,train,7vahyY7NUV8_000316,1,val,0.4315
+41772,159191,5,airplane,71234,JS6QiqZQQ4A,186,airplane flyby,train,JS6QiqZQQ4A_000186,1,val,0.5256
+566824,159999,5,airplane,165132,nTfeQ5Xsw14,90,airplane flyby,train,nTfeQ5Xsw14_000090,1,val,0.3362
+174723,156985,5,airplane,158495,lIKw70L1RSs,0,airplane flyby,train,lIKw70L1RSs_000000,1,val,0.5271
+175942,161295,5,airplane,29607,6t10G_i_EbE,1,airplane flyby,train,6t10G_i_EbE_000001,1,val,0.4308
+179415,157982,5,airplane,160583,lxwuPqXxpgE,633,airplane,train,lxwuPqXxpgE_000633,1,val,0.3734
+49434,159266,5,airplane,170226,pBdxhurSaro,83,airplane flyby,train,pBdxhurSaro_000083,1,val,0.5121
+448288,157866,5,airplane,176601,rOkLNRHPloQ,260,airplane,train,rOkLNRHPloQ_000260,1,val,0.5394
+457054,156838,5,airplane,89900,PYo7P9sWaAE,105,airplane flyby,train,PYo7P9sWaAE_000105,1,val,0.6881
+72776,157249,5,airplane,145691,h0Mvpk3jsVM,120,airplane flyby,train,h0Mvpk3jsVM_000120,1,val,0.6291
+336384,156442,5,airplane,49210,CiJzj5lacz4,25,airplane flyby,train,CiJzj5lacz4_000025,1,val,0.5391
+358200,247223,5,airplane,73077,K1Lnj6PQ89Y,10,airplane flyby,train,K1Lnj6PQ89Y_000010,1,val,0.4356
+495637,159441,5,airplane,132464,ceDz8WgcexA,9,airplane flyby,train,ceDz8WgcexA_000009,1,val,0.627
+509406,157220,5,airplane,152722,jNCR29ZvJ_I,63,airplane flyby,train,jNCR29ZvJ_I_000063,1,val,0.4339
+379605,158977,5,airplane,64415,HMO0ibdFAUw,85,airplane flyby,train,HMO0ibdFAUw_000085,1,val,0.4292
+379612,1364103,5,airplane,169195,oqrw4Aws708,122,airplane flyby,train,oqrw4Aws708_000122,1,val,0.8895
+125365,157347,5,airplane,97949,SCIJ0F62og4,35,airplane flyby,train,SCIJ0F62og4_000035,1,val,0.5756
+310331,1634597,76,keyboard,50302,D2HyDCMIQ50,70,typing on computer keyboard,train,D2HyDCMIQ50_000070,1,val,0.4497
+453620,1116370,76,keyboard,41560,AUJPBPyRRSk,20,typing on computer keyboard,train,AUJPBPyRRSk_000020,1,val,0.2378
+467112,2175402,24,zebra,156911,klxCOdMOIO8,5,zebra braying,train,klxCOdMOIO8_000005,1,val,0.2446
+540859,588604,24,zebra,79386,M2JpCYeM3R4,34,zebra braying,train,M2JpCYeM3R4_000034,1,val,0.4764
+344261,1412094,24,zebra,34768,8PeU_sHRydk,16,zebra braying,train,8PeU_sHRydk_000016,1,val,0.0747
+106769,589324,24,zebra,166088,nmlpJ-6rmak,0,zebra braying,train,nmlpJ-6rmak_000000,1,val,0.5344
+115071,591086,24,zebra,7712,0vFY4a7TW0g,11,zebra braying,train,0vFY4a7TW0g_000011,1,val,0.6702
+491997,591480,24,zebra,45806,Bi_NvNCIFNs,2,zebra braying,train,Bi_NvNCIFNs_000002,1,val,0.4679
+131613,588602,24,zebra,135467,deyihxBk1zs,0,zebra braying,train,deyihxBk1zs_000000,1,val,0.4491
+115379,588178,24,zebra,103189,U-uAS0q96Xc,12,zebra braying,train,U-uAS0q96Xc_000012,1,val,0.4774
+99040,590102,24,zebra,107123,VKiPbP9J4jI,97,zebra braying,train,VKiPbP9J4jI_000097,1,val,0.1412
+131895,588796,24,zebra,67567,IK6KzFOUENI,0,zebra braying,train,IK6KzFOUENI_000000,1,val,0.4841
+312486,589969,24,zebra,82820,NB0jC7Qb6kE,49,zebra braying,train,NB0jC7Qb6kE_000049,1,val,0.5056
+329034,590333,24,zebra,101116,THXbh5VolBY,0,zebra braying,train,THXbh5VolBY_000000,1,val,0.41
+460198,588710,24,zebra,86997,O_T1lfj0rXI,2,zebra braying,train,O_T1lfj0rXI_000002,1,val,0.5419
+99922,588206,24,zebra,169604,ozPGTwp3UwA,45,zebra braying,train,ozPGTwp3UwA_000045,1,val,0.3983
+401625,57427,19,horse,86784,OVCSkrAgDf0,24,horse neighing,train,OVCSkrAgDf0_000024,1,val,0.3483
+11968,55318,19,horse,82714,N8metNu5X8g,33,horse neighing,train,N8metNu5X8g_000033,1,val,0.3227
+414888,55217,19,horse,131375,cITGmBV0O1U,27,horse neighing,train,cITGmBV0O1U_000027,1,val,0.4232
+289949,54988,19,horse,11326,1s5eqhfPIqw,30,horse neighing,train,1s5eqhfPIqw_000030,1,val,0.231
+304693,55386,19,horse,29458,6q2g2j_tkPs,6,horse clip-clop,train,6q2g2j_tkPs_000006,1,val,0.2745
+437226,54001,19,horse,41466,ASZTmlqS4GU,241,horse clip-clop,train,ASZTmlqS4GU_000241,1,val,0.5562
+330315,53932,19,horse,45300,B_fmaC-xOX0,30,horse clip-clop,train,B_fmaC-xOX0_000030,1,val,0.9451
+217636,59718,19,horse,129644,bhbD_y4u_aw,54,horse neighing,train,bhbD_y4u_aw_000054,1,val,0.7964
+481893,54454,19,horse,15718,31Fy30N1-I4,30,horse clip-clop,train,31Fy30N1-I4_000030,1,val,0.069
+101013,56415,19,horse,2161,-X0E4OYFg-4,5,horse clip-clop,train,-X0E4OYFg-4_000005,1,val,0.7549
+235358,55407,19,horse,13933,2Yi4Z9-cuiE,9,horse clip-clop,train,2Yi4Z9-cuiE_000009,1,val,0.4987
+380820,53542,19,horse,99462,SiRaK8mLvTQ,82,horse neighing,train,SiRaK8mLvTQ_000082,1,val,0.3387
+517603,55881,19,horse,137648,ePIKNabrZmQ,188,horse clip-clop,train,ePIKNabrZmQ_000188,1,val,0.3286
+518249,54126,19,horse,14747,2lIszX4ZAfY,30,horse clip-clop,train,2lIszX4ZAfY_000030,1,val,0.6469
+88609,496645,94,baby,195973,yuwWCT-LiCs,1,baby laughter,train,yuwWCT-LiCs_000001,1,val,0.7097
+265382,431083,94,baby,113446,XSGwkD6RqCI,0,baby laughter,train,XSGwkD6RqCI_000000,1,val,0.5052
+145849,555401,94,baby,142541,g-g70K0MoB0,30,baby crying,train,g-g70K0MoB0_000030,1,val,0.5024
+158044,482524,94,baby,105140,UdPGoic5frs,20,baby laughter,train,UdPGoic5frs_000020,1,val,0.4275
+209875,454355,94,baby,130877,c7PHYUDTv6Q,30,baby crying,train,c7PHYUDTv6Q_000030,1,val,0.4637
+512387,505242,94,baby,125437,aM9fEuqoIyE,14,baby laughter,train,aM9fEuqoIyE_000014,1,val,0.3857
+125228,470303,94,baby,198578,zo6g0UvoQyU,21,baby crying,train,zo6g0UvoQyU_000021,1,val,0.4164
+44474,183024,94,baby,27739,6KAvYiBQq6k,53,baby crying,train,6KAvYiBQq6k_000053,1,val,0.2822
+165012,430978,94,baby,118158,YyuA80zypUw,1,baby laughter,train,YyuA80zypUw_000001,1,val,0.4615
+190905,430017,94,baby,184655,ueIn_Vho05Q,21,baby crying,train,ueIn_Vho05Q_000021,1,val,0.5776
+1360,184444,94,baby,168048,oStdlmYHRNw,15,baby crying,train,oStdlmYHRNw_000015,1,val,0.7126
+197635,488769,94,baby,112756,XDlWtJKn7Ls,28,baby babbling,train,XDlWtJKn7Ls_000028,1,val,0.3847
+175088,1737300,94,baby,152769,jOQNSWwmSns,3,baby crying,train,jOQNSWwmSns_000003,1,val,0.5505
+524677,452399,94,baby,144180,gXlYJQGvbew,87,baby laughter,train,gXlYJQGvbew_000087,1,val,0.7729
+289152,460601,94,baby,100651,T75Cfe-iFGs,31,baby crying,train,T75Cfe-iFGs_000031,1,val,0.5053
+205636,1733130,94,baby,192728,xoIJFqxONr0,20,baby crying,train,xoIJFqxONr0_000020,1,val,0.5015
+6981,463845,94,baby,25295,5eOhd6g0Kxw,75,baby laughter,train,5eOhd6g0Kxw_000075,1,val,0.4757
+281733,434022,94,baby,183096,u0apscgwF8I,146,baby laughter,train,u0apscgwF8I_000146,1,val,0.571
+15582,518873,94,baby,89745,PV_WnciRs2I,23,baby crying,train,PV_WnciRs2I_000023,1,val,0.5328
+519588,421871,94,baby,43761,B77DiGXFOtk,16,baby crying,train,B77DiGXFOtk_000016,1,val,0.762
+540174,1746513,94,baby,165757,nftIdrYfmeo,18,baby laughter,train,nftIdrYfmeo_000018,1,val,0.5334
+564211,458368,94,baby,30071,70J0xPHYPaA,23,baby laughter,train,70J0xPHYPaA_000023,1,val,0.7988
+329242,1713714,94,baby,43654,B4z-sVTAhwE,43,baby babbling,train,B4z-sVTAhwE_000043,1,val,0.4481
+368041,424158,94,baby,60221,G11_iEsyjAc,28,baby crying,train,G11_iEsyjAc_000028,1,val,0.7844
+118642,470923,94,baby,48298,CTHLav0r8kg,12,baby laughter,train,CTHLav0r8kg_000012,1,val,0.5613
+191648,427466,94,baby,37879,9OcjdsNSKj8,242,baby babbling,train,9OcjdsNSKj8_000242,1,val,0.3431
+364484,484647,94,baby,149491,iFwmUllLcR4,26,baby laughter,train,iFwmUllLcR4_000026,1,val,0.5119
+124387,429580,94,baby,30573,78jBV8V8_VU,18,baby babbling,train,78jBV8V8_VU_000018,1,val,0.4636
+446359,1227152,94,baby,99801,Sq3WO8tTndI,0,baby laughter,train,Sq3WO8tTndI_000000,1,val,0.5507
+213555,453243,94,baby,147004,hTPCnrEBoZk,41,baby babbling,train,hTPCnrEBoZk_000041,1,val,0.4313
+221524,428839,94,baby,76969,LGWA6yziPGQ,171,baby laughter,train,LGWA6yziPGQ_000171,1,val,0.4952
+278359,195296,94,baby,130044,bpwsd9wZiKk,50,baby laughter,train,bpwsd9wZiKk_000050,1,val,0.4922
+292751,422598,94,baby,175897,rAKeJfIC4_o,99,baby babbling,train,rAKeJfIC4_o_000099,1,val,0.5033
+25990,459987,94,baby,178193,rzP98wnHYzY,80,baby laughter,train,rzP98wnHYzY_000080,1,val,0.5328
+548318,205921,94,baby,104052,UINlIiZv47w,40,baby laughter,train,UINlIiZv47w_000040,1,val,0.7962
+461114,459572,94,baby,160931,m41dH4BqIa8,30,baby crying,train,m41dH4BqIa8_000030,1,val,0.6828
+220113,440691,94,baby,126424,aeiXr2U079g,30,baby crying,train,aeiXr2U079g_000030,1,val,0.3801
+36322,484720,94,baby,32254,7dYuebt1beI,52,baby laughter,train,7dYuebt1beI_000052,1,val,0.4838
+214293,557936,94,baby,132168,cZH7eyQScdw,61,baby babbling,train,cZH7eyQScdw_000061,1,val,0.5413
+259610,1229859,94,baby,169700,p0QI1jgrj7g,7,baby laughter,train,p0QI1jgrj7g_000007,1,val,0.5074
+217191,466553,94,baby,12516,2AxAYXhrLGg,50,baby crying,train,2AxAYXhrLGg_000050,1,val,0.5132
+549715,491355,94,baby,115443,Y5o9zxjJ1fs,118,baby babbling,train,Y5o9zxjJ1fs_000118,1,val,0.6094
+467332,459946,94,baby,187374,w-GJ9kJ48x8,48,baby babbling,train,w-GJ9kJ48x8_000048,1,val,0.503
+139152,41306,16,bird,38465,9_5ohULuZVs,10,mynah bird singing,train,9_5ohULuZVs_000010,1,val,0.4795
+272729,36174,16,bird,100979,TEP2KbsY1e8,66,mynah bird singing,train,TEP2KbsY1e8_000066,1,val,0.8842
+538444,36851,16,bird,192010,x_uext1quY4,45,mynah bird singing,train,x_uext1quY4_000045,1,val,0.5946
+17474,37030,16,bird,163783,n0PnM0u47m4,42,mynah bird singing,train,n0PnM0u47m4_000042,1,val,0.7163
+544005,38015,16,bird,55193,ERbL-zEC5lA,4,mynah bird singing,train,ERbL-zEC5lA_000004,1,val,0.5891
+260794,2064801,16,bird,68568,IcAY1nl83I4,386,mynah bird singing,train,IcAY1nl83I4_000386,1,val,0.8072
+263434,1107197,74,mouse,112042,X-_UEJCtSqc,381,mouse clicking,train,X-_UEJCtSqc_000381,1,val,0.6951
+135475,1106934,74,mouse,111718,Wtkc35uKPAo,72,mouse clicking,train,Wtkc35uKPAo_000072,1,val,0.8624
+135914,1629332,74,mouse,58012,FJrkwKQAClI,71,mouse clicking,train,FJrkwKQAClI_000071,1,val,0.0452
+267932,1104761,74,mouse,142157,ftBVWtBRLRk,3,mouse clicking,train,ftBVWtBRLRk_000003,1,val,0.6282
+400417,1107412,74,mouse,156571,ke7EZ2vx9LQ,227,mouse clicking,train,ke7EZ2vx9LQ_000227,1,val,0.9616
+533949,1105717,74,mouse,164780,nMFWoaDDn38,223,mouse clicking,train,nMFWoaDDn38_000223,1,val,0.8233
+12443,1107173,74,mouse,96095,RZtW8HQRZKI,23,mouse clicking,train,RZtW8HQRZKI_000023,1,val,0.9606
+12463,1105876,74,mouse,171286,pZliEONQcyk,122,mouse clicking,train,pZliEONQcyk_000122,1,val,0.6494
+144163,1105891,74,mouse,101455,TORksFPgMEw,56,mouse clicking,train,TORksFPgMEw_000056,1,val,0.5101
+277015,1104817,74,mouse,57859,FGlymPOoYhs,152,mouse clicking,train,FGlymPOoYhs_000152,1,val,0.8276
+277161,1105948,74,mouse,66305,HwvUFTw2RLw,163,mouse clicking,train,HwvUFTw2RLw_000163,1,val,0.6963
+146098,1106840,74,mouse,71877,JeMA3fwjmLA,40,mouse clicking,train,JeMA3fwjmLA_000040,1,val,0.9061
+539719,1104951,74,mouse,98463,SNl6ebKdLXc,358,mouse clicking,train,SNl6ebKdLXc_000358,1,val,0.2662
+277795,1105974,74,mouse,159137,lW1KHigkb0k,3,mouse clicking,train,lW1KHigkb0k_000003,1,val,0.9861
+540912,1107056,74,mouse,106762,VCS5RW2vnAA,312,mouse clicking,train,VCS5RW2vnAA_000312,1,val,0.1365
+541117,1106774,74,mouse,123131,_cO2JQZW8FQ,129,mouse clicking,train,_cO2JQZW8FQ_000129,1,val,0.4808
+411405,1104897,74,mouse,98840,SWmgIERIQks,122,mouse clicking,train,SWmgIERIQks_000122,1,val,0.4862
+543183,1104686,74,mouse,187349,vzfnevta26Y,135,mouse clicking,train,vzfnevta26Y_000135,1,val,0.89
+412853,2134808,74,mouse,35131,8X-q-W6MavY,80,mouse clicking,train,8X-q-W6MavY_000080,1,val,0.6224
+415646,1629173,74,mouse,52302,DcLWpQjk4Ms,174,mouse clicking,train,DcLWpQjk4Ms_000174,1,val,0.5651
+154066,1105967,74,mouse,104335,UObDO5ZdY8Y,23,mouse clicking,train,UObDO5ZdY8Y_000023,1,val,0.7457
+416322,1105945,74,mouse,152840,jPngzg_ursk,161,mouse clicking,train,jPngzg_ursk_000161,1,val,0.65
+154701,1106903,74,mouse,139759,f5qlKDAXJcI,40,mouse clicking,train,f5qlKDAXJcI_000040,1,val,0.1165
+549115,1971638,74,mouse,16213,38CTARZ4z88,349,mouse clicking,train,38CTARZ4z88_000349,1,val,0.7466
+290420,1105636,74,mouse,44673,BNuIRyShkgs,114,mouse clicking,train,BNuIRyShkgs_000114,1,val,0.6112
+423083,1105354,74,mouse,156733,khltQteBGD4,624,mouse clicking,train,khltQteBGD4_000624,1,val,0.8312
+30001,1107029,74,mouse,12420,293e36SBg4M,373,mouse clicking,train,293e36SBg4M_000373,1,val,0.7377
+554408,1106225,74,mouse,168040,oShrVlWpJ-s,32,mouse clicking,train,oShrVlWpJ-s_000032,1,val,0.3756
+161386,1105108,74,mouse,156732,khltQteBGD4,474,mouse clicking,train,khltQteBGD4_000474,1,val,0.6879
+555800,1105081,74,mouse,165640,ncx8GSMxdWQ,44,mouse clicking,train,ncx8GSMxdWQ_000044,1,val,0.3227
+294990,1628555,74,mouse,126455,afO6dfNLY2c,114,mouse clicking,train,afO6dfNLY2c_000114,1,val,0.0542
+427306,1107318,74,mouse,80687,MTaGPbG1aCM,328,mouse clicking,train,MTaGPbG1aCM_000328,1,val,0.658
+558602,1106308,74,mouse,165201,nUtsdhrhJuA,1,mouse clicking,train,nUtsdhrhJuA_000001,1,val,0.595
+427666,2134819,74,mouse,96096,RZtW8HQRZKI,118,mouse clicking,train,RZtW8HQRZKI_000118,1,val,0.8996
+559427,1105283,74,mouse,10537,1eZ97ewb54Y,156,mouse clicking,train,1eZ97ewb54Y_000156,1,val,0.8232
+168546,1106995,74,mouse,142167,ftTVI0loVDo,35,mouse clicking,train,ftTVI0loVDo_000035,1,val,0.4466
+431923,1105135,74,mouse,83772,NVg4FZmr_vM,25,mouse clicking,train,NVg4FZmr_vM_000025,1,val,0.7069
+301039,1107050,74,mouse,89154,PIZyzsm7Za0,0,mouse clicking,train,PIZyzsm7Za0_000000,1,val,0.6823
+39852,1107241,74,mouse,91910,QBEAGPaHdX8,3,mouse clicking,train,QBEAGPaHdX8_000003,1,val,0.421
+173069,1104807,74,mouse,147796,hi6XaqUjKTA,32,mouse clicking,train,hi6XaqUjKTA_000032,1,val,0.3056
+173832,1106780,74,mouse,141138,fYxZ3IqxC6Q,27,mouse clicking,train,fYxZ3IqxC6Q_000027,1,val,0.3157
+44818,1105010,74,mouse,57331,F5BrGwgDJiw,215,mouse clicking,train,F5BrGwgDJiw_000215,1,val,0.7669
+45406,1971821,74,mouse,149468,iFcbb88qAVE,10,mouse clicking,train,iFcbb88qAVE_000010,1,val,0.2923
+439333,1104956,74,mouse,16554,3EIJ18FyyRg,90,mouse clicking,train,3EIJ18FyyRg_000090,1,val,0.4562
+309568,1104894,74,mouse,45728,Bh4WwffKpaE,20,mouse clicking,train,Bh4WwffKpaE_000020,1,val,0.2329
+572495,1106166,74,mouse,6753,0eJblRVSQ7U,233,mouse clicking,train,0eJblRVSQ7U_000233,1,val,0.7526
+315637,1104759,74,mouse,88863,PBefvbEK3Bs,55,mouse clicking,train,PBefvbEK3Bs_000055,1,val,0.6897
+54083,1105925,74,mouse,136063,drnOPQCN3tY,21,mouse clicking,train,drnOPQCN3tY_000021,1,val,0.4787
+447548,1105310,74,mouse,74365,KSR4Xg7C3Sk,7,mouse clicking,train,KSR4Xg7C3Sk_000007,1,val,0.6225
+4595,244220,3,car,14739,2l2d1WcA8sI,328,car engine starting,train,2l2d1WcA8sI_000328,1,val,0.0816
+534723,1773152,3,car,179535,sYkq6Mg3PMY,40,"race car, auto racing",train,sYkq6Mg3PMY_000040,1,val,0.0388
+10545,243007,3,car,50567,D7dt4cg1zBE,23,car engine knocking,train,D7dt4cg1zBE_000023,1,val,0.2561
+278240,139652,3,car,93700,Qo5Hd6y4ICE,70,"race car, auto racing",train,Qo5Hd6y4ICE_000070,1,val,0.7294
+413339,138163,3,car,179978,skkGUmLWD8I,80,car engine knocking,train,skkGUmLWD8I_000080,1,val,0.9606
+156503,141691,3,car,31853,7WuM_Qczznk,50,"race car, auto racing",train,7WuM_Qczznk_000050,1,val,0.976
+290560,136318,3,car,46563,Bx53-erYQuo,184,car engine idling,train,Bx53-erYQuo_000184,1,val,0.3275
+168932,1772933,3,car,25028,5__ReeJrrwU,52,car engine starting,train,5__ReeJrrwU_000052,1,val,0.9083
+171464,348626,3,car,140705,fPZe_fNLkLI,30,"race car, auto racing",train,fPZe_fNLkLI_000030,1,val,0.0943
+179874,134864,3,car,133107,cs-A3Tdt1r8,13,car engine idling,train,cs-A3Tdt1r8_000013,1,val,0.026
+442685,134039,3,car,128494,bJvL2DQdIG8,340,"race car, auto racing",train,bJvL2DQdIG8_000340,1,val,0.7306
+66156,2041239,3,car,120925,ZsWzYwUCOQQ,200,"race car, auto racing",train,ZsWzYwUCOQQ_000200,1,val,0.5868
+69189,143968,3,car,83610,NRRPTFNTL4A,380,"race car, auto racing",train,NRRPTFNTL4A_000380,1,val,0.8521
+467721,352310,3,car,129093,bWfTxd5nHOI,30,car engine starting,train,bWfTxd5nHOI_000030,1,val,0.3898
+77383,138004,3,car,156038,kUE2Bo2NIYg,51,car engine starting,train,kUE2Bo2NIYg_000051,1,val,0.9333
+342683,132317,3,car,29896,6yko25cRB20,20,"race car, auto racing",train,6yko25cRB20_000020,1,val,0.96
+82565,1775740,3,car,47974,CMoJV9bMyZ8,485,car engine idling,train,CMoJV9bMyZ8_000485,1,val,0.4073
+213922,136926,3,car,49020,CfARy6C6AK4,10,"race car, auto racing",train,CfARy6C6AK4_000010,1,val,0.1353
+217290,1341400,3,car,191067,xGpB6A5Kg-Y,30,car passing by,train,xGpB6A5Kg-Y_000030,1,val,0.0126
+349310,1345510,3,car,27524,6Fu9JcT1HMU,85,car engine idling,train,6Fu9JcT1HMU_000085,1,val,0.9724
+88866,145412,3,car,37782,9M6OeeZ0lgs,14,car engine knocking,train,9M6OeeZ0lgs_000014,1,val,0.0471
+483249,1785594,3,car,120778,ZpBiPZtq2ao,303,car engine idling,train,ZpBiPZtq2ao_000303,1,val,0.5456
+223129,1345706,3,car,145142,gq_mPxAntjI,40,car engine starting,train,gq_mPxAntjI_000040,1,val,0.1679
+357552,1357938,3,car,77338,LO9Ziy69Q80,18,car passing by,train,LO9Ziy69Q80_000018,1,val,0.9273
+357800,1771149,3,car,112436,X7kNfLxZ3_8,0,car engine knocking,train,X7kNfLxZ3_8_000000,1,val,0.2496
+98194,1773298,3,car,95387,RL_wAS82diQ,40,car engine starting,train,RL_wAS82diQ_000040,1,val,0.5283
+360500,1347066,3,car,101296,TL6XgsbDfOI,180,"race car, auto racing",train,TL6XgsbDfOI_000180,1,val,0.0344
+233017,134188,3,car,106568,V7Ey5nsGLh0,30,car passing by,train,V7Ey5nsGLh0_000030,1,val,0.9343
+499028,344904,3,car,127073,arytWut8KmU,470,"race car, auto racing",train,arytWut8KmU_000470,1,val,0.4693
+370922,1781861,3,car,109541,WBdWrjXqtjw,17,car engine idling,train,WBdWrjXqtjw_000017,1,val,0.9621
+245162,142299,3,car,140629,fNwovuulJiM,13,car engine starting,train,fNwovuulJiM_000013,1,val,0.9377
+507603,137553,3,car,97329,RzVIJLuLfu4,520,"race car, auto racing",train,RzVIJLuLfu4_000520,1,val,0.9734
+248360,133555,3,car,136853,e8S6T3s_Y5k,24,car engine knocking,train,e8S6T3s_Y5k_000024,1,val,0.4488
+249670,1193486,3,car,12224,25q7wJB-Yak,130,"race car, auto racing",train,25q7wJB-Yak_000130,1,val,0.4764
+515566,135374,3,car,16343,3AOgy13HWhk,38,car engine knocking,train,3AOgy13HWhk_000038,1,val,0.9452
+122582,2044907,3,car,89778,PWYfc2-cPAs,130,"race car, auto racing",train,PWYfc2-cPAs_000130,1,val,0.7398
+125848,131895,3,car,100488,T3ImFC4d8R4,40,"race car, auto racing",train,T3ImFC4d8R4_000040,1,val,0.1085
+519319,1353870,3,car,120888,ZrwmLw8-dG4,19,car engine knocking,train,ZrwmLw8-dG4_000019,1,val,0.0471
+388311,2038899,3,car,107627,VWa35NYF-CM,10,car engine knocking,train,VWa35NYF-CM_000010,1,val,0.5962
+519974,2038584,3,car,24749,5W-7zlBS8RU,77,car engine idling,train,5W-7zlBS8RU_000077,1,val,0.0984
+530913,49636,17,cat,101372,TMpPS4se2YQ,137,cat purring,train,TMpPS4se2YQ_000137,1,val,0.8342
+536023,48717,17,cat,85735,-YpovYcGB4I,12,cat meowing,train,-YpovYcGB4I_000012,1,val,0.4283
+417802,46283,17,cat,153779,-q_bj2uHkWc,324,cat purring,train,-q_bj2uHkWc_000324,1,val,0.5502
+465495,52632,17,cat,112334,X5NApn3yfr4,153,cat growling,train,X5NApn3yfr4_000153,1,val,0.535
+100586,50673,17,cat,10185,1ZiKrVqYzVo,30,cat meowing,train,1ZiKrVqYzVo_000030,1,val,0.8339
+124567,48036,17,cat,103088,Ty3fxuR9P6g,52,cat hissing,train,Ty3fxuR9P6g_000052,1,val,0.4099
+49194,655898,43,tennis racket,193825,yBk8Rigopug,58,playing tennis,train,yBk8Rigopug_000058,1,val,0.9219
+57387,655025,43,tennis racket,110181,WQ3vV9R8e0g,49,playing tennis,train,WQ3vV9R8e0g_000049,1,val,0.5435
+491581,655118,43,tennis racket,39975,A1ulg7slwrA,479,playing tennis,train,A1ulg7slwrA_000479,1,val,0.4774
+540775,657161,43,tennis racket,182679,tsL7ovOLJB0,58,playing tennis,train,tsL7ovOLJB0_000058,1,val,0.1913
+508017,657340,43,tennis racket,175709,r65XNKfBbFU,319,playing tennis,train,r65XNKfBbFU_000319,1,val,0.69
+360571,656623,43,tennis racket,114054,Xdq4lNRuZx8,9,playing tennis,train,Xdq4lNRuZx8_000009,1,val,0.3089
+336044,654720,43,tennis racket,106169,UzopUp4NuQs,64,playing tennis,train,UzopUp4NuQs_000064,1,val,0.1415
+295082,657655,43,tennis racket,104831,UYGeHuFiUKY,189,playing tennis,train,UYGeHuFiUKY_000189,1,val,0.7489
+114868,656144,43,tennis racket,19181,3wirS8eqVYI,62,playing tennis,train,3wirS8eqVYI_000062,1,val,0.5737
+344254,657654,43,tennis racket,177065,rZl881ilvr0,3,playing tennis,train,rZl881ilvr0_000003,1,val,0.4541
+311497,655869,43,tennis racket,175223,qw3JiXhP-4s,13,playing tennis,train,qw3JiXhP-4s_000013,1,val,0.2422
+524559,655353,43,tennis racket,95047,RF3m1nsR1yg,13,playing tennis,train,RF3m1nsR1yg_000013,1,val,0.6417
+139551,657210,43,tennis racket,142594,g0pKYv_X4tk,0,playing tennis,train,g0pKYv_X4tk_000000,1,val,0.7889
+237919,656655,43,tennis racket,195263,yfShxiRD3N0,0,playing tennis,train,yfShxiRD3N0_000000,1,val,0.1755
+33300,658104,43,tennis racket,38698,9dZ2qW0ojek,52,playing tennis,train,9dZ2qW0ojek_000052,1,val,0.7841
+238124,657041,43,tennis racket,121604,_5pmDBFVnXg,372,playing tennis,train,_5pmDBFVnXg_000372,1,val,0.8109
+361027,658003,43,tennis racket,135503,df_Xv2M5WT4,226,playing tennis,train,df_Xv2M5WT4_000226,1,val,0.5851
+377423,656432,43,tennis racket,129601,bgnGkhMUjdM,358,playing tennis,train,bgnGkhMUjdM_000358,1,val,0.2194
+8807,656825,43,tennis racket,174147,qX_Pk0DHMxY,14,playing tennis,train,qX_Pk0DHMxY_000014,1,val,0.7899
+328306,1864305,43,tennis racket,121041,ZuwSkX0RQQY,0,playing tennis,train,ZuwSkX0RQQY_000000,1,val,0.372
+180851,657727,43,tennis racket,65359,He9_MdIqh5M,142,playing tennis,train,He9_MdIqh5M_000142,1,val,0.7468
+8872,658094,43,tennis racket,96372,ReapbTRiv4w,1,playing tennis,train,ReapbTRiv4w_000001,1,val,0.5956
+385728,659277,43,tennis racket,97014,RrxhC6ARuNA,1,playing tennis,train,RrxhC6ARuNA_000001,1,val,0.8556
+377543,658253,43,tennis racket,121042,ZuwSkX0RQQY,343,playing tennis,train,ZuwSkX0RQQY_000343,1,val,0.8087
+516840,658483,43,tennis racket,130366,by5umnFUoI8,0,playing tennis,train,by5umnFUoI8_000000,1,val,0.6587
+9003,656799,43,tennis racket,2065,-VudsuhSnX4,79,playing tennis,train,-VudsuhSnX4_000079,1,val,0.4699
+574277,655895,43,tennis racket,123067,_aiLR1SkoXI,0,playing tennis,train,_aiLR1SkoXI_000000,1,val,0.8765
+205648,656397,43,tennis racket,3928,-yE8H3t_0IU,22,playing tennis,train,-yE8H3t_0IU_000022,1,val,0.6683
+279385,657790,43,tennis racket,74646,KXfN9Z4U7KY,38,playing tennis,train,KXfN9Z4U7KY_000038,1,val,0.5932
+369529,658259,43,tennis racket,139499,f0THBbpOV7s,86,playing tennis,train,f0THBbpOV7s_000086,1,val,0.4717
+222101,657138,43,tennis racket,171277,pZXgMSoKWi4,8,playing tennis,train,pZXgMSoKWi4_000008,1,val,0.392
+123849,656645,43,tennis racket,146840,hPuylJBmk_8,0,playing tennis,train,hPuylJBmk_8_000000,1,val,0.4986
+361420,655818,43,tennis racket,131493,cLI_xxNdmjU,26,playing tennis,train,cLI_xxNdmjU_000026,1,val,0.3008
+41962,658312,43,tennis racket,105199,UegbSHFxqQs,57,playing tennis,train,UegbSHFxqQs_000057,1,val,0.7386
+197225,61342,20,sheep,3963,-yqdevdVYZ4,70,sheep bleating,train,-yqdevdVYZ4_000070,1,val,0.6054
+115372,1818427,20,sheep,184518,uabYEpmaflY,70,sheep bleating,train,uabYEpmaflY_000070,1,val,0.4573
+312306,1405601,20,sheep,38039,9RxMovjcgP4,23,sheep bleating,train,9RxMovjcgP4_000023,1,val,0.4836
+173196,63914,20,sheep,24066,5IuRzJRrRpQ,53,sheep bleating,train,5IuRzJRrRpQ_000053,1,val,0.6439
+459975,1817698,20,sheep,82056,MwAcQPhAytA,30,sheep bleating,train,MwAcQPhAytA_000030,1,val,0.4903
+550094,61804,20,sheep,197448,zQUlGezntGo,40,sheep bleating,train,zQUlGezntGo_000040,1,val,0.6237
+58933,62879,20,sheep,163245,mqNHhsRsZvw,30,sheep bleating,train,mqNHhsRsZvw_000030,1,val,0.352
+272008,64515,20,sheep,173883,qRdmAscQbDg,28,sheep bleating,train,qRdmAscQbDg_000028,1,val,0.6315
+411767,62283,20,sheep,50501,D6Xt-fOZy2k,0,sheep bleating,train,D6Xt-fOZy2k_000000,1,val,0.6967
+75954,61181,20,sheep,152324,jE12i5ZvEDU,97,sheep bleating,train,jE12i5ZvEDU_000097,1,val,0.5858
+485830,60998,20,sheep,147800,hi9BYyB4CUE,20,sheep bleating,train,hi9BYyB4CUE_000020,1,val,0.6818
+396410,64408,20,sheep,183043,u-KJWz-5n0g,7,sheep bleating,train,u-KJWz-5n0g_000007,1,val,0.3885
+291755,61810,20,sheep,87256,OfPyR3WdeFQ,0,sheep bleating,train,OfPyR3WdeFQ_000000,1,val,0.177
+275581,61972,20,sheep,54172,E8od9FUJDjI,22,sheep bleating,train,E8od9FUJDjI_000022,1,val,0.29
+333286,62001,20,sheep,272,-32R7lVBhoI,30,sheep bleating,train,-32R7lVBhoI_000030,1,val,0.5612
+169588,61624,20,sheep,13681,2Uz5aN8199g,21,sheep bleating,train,2Uz5aN8199g_000021,1,val,0.5686
+407548,62463,20,sheep,150877,ikGKQzNz-ok,30,sheep bleating,train,ikGKQzNz-ok_000030,1,val,0.2598
+530731,65296,20,sheep,96486,RgvWoNbof5s,4,sheep bleating,train,RgvWoNbof5s_000004,1,val,0.6159
+178761,61368,20,sheep,152043,j87qB5vJQgE,71,sheep bleating,train,j87qB5vJQgE_000071,1,val,0.3199
+318204,2068074,20,sheep,76232,L1Pmg3BxCCM,5,sheep bleating,train,L1Pmg3BxCCM_000005,1,val,0.4435
+564098,61544,20,sheep,180289,suA6m0HSQSs,72,sheep bleating,train,suA6m0HSQSs_000072,1,val,0.5713
+318476,66614,20,sheep,9155,1J5rbm5eew4,20,sheep bleating,train,1J5rbm5eew4_000020,1,val,0.5276
+458027,61977,20,sheep,138807,en6X7-Y5Sy8,14,sheep bleating,train,en6X7-Y5Sy8_000014,1,val,0.2711
+483285,1406515,20,sheep,1968,-URzO1H3bs8,30,sheep bleating,train,-URzO1H3bs8_000030,1,val,0.3678
+396825,5123,18,dog,153740,jimsBxG0_tM,50,dog barking,train,jimsBxG0_tM_000050,1,val,0.9131
+396933,12767,18,dog,54835,ELZ1iTb7ggs,47,dog barking,train,ELZ1iTb7ggs_000047,1,val,0.8104
+401299,10201,18,dog,43112,AvUar3S_B9c,4,dog growling,train,AvUar3S_B9c_000004,1,val,0.8174
+283748,6220,18,dog,154815,k4XYQ4Ul4sA,48,dog howling,train,k4XYQ4Ul4sA_000048,1,val,0.3107
+22008,13690,18,dog,190384,x1Rt2zN-oXo,93,dog growling,train,x1Rt2zN-oXo_000093,1,val,0.6747
+23695,8152,18,dog,23693,5BvVQuDZHos,46,dog howling,train,5BvVQuDZHos_000046,1,val,0.2586
+26645,3265,18,dog,13040,2KKidnTUl_k,11,dog whimpering,train,2KKidnTUl_k_000011,1,val,0.362
+552005,14346,18,dog,184985,unw-s71Jcos,18,dog whimpering,train,unw-s71Jcos_000018,1,val,0.6337
+556758,8506,18,dog,4588,05yTDlDWEuE,95,dog growling,train,05yTDlDWEuE_000095,1,val,0.7785
+561012,14181,18,dog,199020,zwlDfLMEjTc,2,dog whimpering,train,zwlDfLMEjTc_000002,1,val,0.5683
+42355,13850,18,dog,54685,EI-KTa2vm1k,24,dog barking,train,EI-KTa2vm1k_000024,1,val,0.3664
+305323,12217,18,dog,160524,lwvg4HiwZgY,4,dog barking,train,lwvg4HiwZgY_000004,1,val,0.5326
+66217,2067145,18,dog,198489,zltJPqiLC0M,30,dog barking,train,zltJPqiLC0M_000030,1,val,0.1519
+204889,10762,18,dog,128086,bChI5c4Hi8g,14,dog baying,train,bChI5c4Hi8g_000014,1,val,0.318
+471015,3704,18,dog,3614,-t4hHBgT66Y,33,dog howling,train,-t4hHBgT66Y_000033,1,val,0.0955
+342921,2067211,18,dog,104007,UHfuOcVa9cI,30,dog barking,train,UHfuOcVa9cI_000030,1,val,0.0246
+481454,1761,18,dog,133103,crwMzIM65Ys,28,dog growling,train,crwMzIM65Ys_000028,1,val,0.3837
+486421,3139,18,dog,95589,RPM1Wg4kzZw,50,dog howling,train,RPM1Wg4kzZw_000050,1,val,0.7711
+495048,2861,18,dog,29548,6rkigce_m8o,110,dog howling,train,6rkigce_m8o_000110,1,val,0.6028
+102735,12790,18,dog,16185,37gZHVr5slo,30,dog bow-wow,train,37gZHVr5slo_000030,1,val,0.2312
+104800,1817148,18,dog,14413,2eneDLL-zN0,25,dog howling,train,2eneDLL-zN0_000025,1,val,0.313
+500100,9872,18,dog,50445,D50R8E8U6YY,15,dog howling,train,D50R8E8U6YY_000015,1,val,0.5802
+242510,1817258,18,dog,164817,nMlxBZTAUEc,15,dog howling,train,nMlxBZTAUEc_000015,1,val,0.5487
+385066,9223,18,dog,31707,7TtPy4ugGM8,30,dog bow-wow,train,7TtPy4ugGM8_000030,1,val,0.7053
+389138,8636,18,dog,66190,Hup8_wHHAK0,30,dog bow-wow,train,Hup8_wHHAK0_000030,1,val,0.2272
+527022,2069329,21,cow,193956,yETLEJD3L78,35,cow lowing,train,yETLEJD3L78_000035,1,val,0.6272
+540846,1819356,21,cow,164720,nKyW_QBihbg,455,cow lowing,train,nKyW_QBihbg_000455,1,val,0.619
+35671,72615,21,cow,70623,JGplwXppvYw,27,cow lowing,train,JGplwXppvYw_000027,1,val,0.4032
+443101,70456,21,cow,37319,9DKMWIjSooU,51,cow lowing,train,9DKMWIjSooU_000051,1,val,0.3536
+448267,75379,21,cow,125988,aXIOevuh_C0,53,cow lowing,train,aXIOevuh_C0_000053,1,val,0.6174
+59789,72730,21,cow,114168,XgYa27B9Ur8,46,cow lowing,train,XgYa27B9Ur8_000046,1,val,0.2759
+198798,1820044,21,cow,116186,YKm10HIpfq8,105,cow lowing,train,YKm10HIpfq8_000105,1,val,0.5616
+461129,70163,21,cow,22018,4j0L0W5MkiI,1,cow lowing,train,4j0L0W5MkiI_000001,1,val,0.4789
+461914,1407270,21,cow,190699,x8g6bh1emPY,0,cow lowing,train,x8g6bh1emPY_000000,1,val,0.399
+331201,2177318,21,cow,3266,-mxbFl5xy1k,0,cow lowing,train,-mxbFl5xy1k_000000,1,val,0.5103
+332243,278293,21,cow,178002,rvJPPtrlgv4,4,cow lowing,train,rvJPPtrlgv4_000004,1,val,0.3983
+397522,639706,41,skateboard,125115,aFdnIdIhBZ8,0,skateboarding,train,aFdnIdIhBZ8_000000,1,val,0.3842
+528720,641948,41,skateboard,76395,L4sVoK7TAdc,13,skateboarding,train,L4sVoK7TAdc_000013,1,val,0.2756
+402650,645388,41,skateboard,191953,xZwujMgqoxs,330,skateboarding,train,xZwujMgqoxs_000330,1,val,0.2968
+16961,642413,41,skateboard,63266,Gzvpnrg7sts,40,skateboarding,train,Gzvpnrg7sts_000040,1,val,0.6696
+283203,638867,41,skateboard,106399,V3QWsYOT0JA,0,skateboarding,train,V3QWsYOT0JA_000000,1,val,0.2667
+153829,639973,41,skateboard,87017,O_qczTQBCEo,0,skateboarding,train,O_qczTQBCEo_000000,1,val,0.139
+416933,640803,41,skateboard,129518,bf4KmAmgEDU,160,skateboarding,train,bf4KmAmgEDU_000160,1,val,0.4158
+287434,640037,41,skateboard,36091,8pS-JhOxEFc,20,skateboarding,train,8pS-JhOxEFc_000020,1,val,0.4871
+30198,642712,41,skateboard,162316,mX_9qUYvjKs,30,skateboarding,train,mX_9qUYvjKs_000030,1,val,0.7378
+423834,643005,41,skateboard,12466,29qN_hyfvNY,200,skateboarding,train,29qN_hyfvNY_000200,1,val,0.4209
+162396,1473682,41,skateboard,128201,bF-KbtkhkGk,20,skateboarding,train,bF-KbtkhkGk_000020,1,val,0.0991
+162774,640260,41,skateboard,158910,lQrnbnRw59U,50,skateboarding,train,lQrnbnRw59U_000050,1,val,0.5866
+33731,639982,41,skateboard,61917,G_8fEpuMWdk,10,skateboarding,train,G_8fEpuMWdk_000010,1,val,0.6112
+298310,645598,41,skateboard,40106,A4FnDxre4a8,0,skateboarding,train,A4FnDxre4a8_000000,1,val,0.3315
+167792,643846,41,skateboard,132151,cYp9f2oVJ9w,0,skateboarding,train,cYp9f2oVJ9w_000000,1,val,0.376
+168248,638020,41,skateboard,31527,7QUukLd3FU4,20,skateboarding,train,7QUukLd3FU4_000020,1,val,0.4469
+41356,642980,41,skateboard,72320,JnKe7NqhA54,250,skateboarding,train,JnKe7NqhA54_000250,1,val,0.6089
+568187,639525,41,skateboard,35395,8aq_di5jbdk,65,skateboarding,train,8aq_di5jbdk_000065,1,val,0.9268
+437221,642878,41,skateboard,55295,ETmduuDWBpU,10,skateboarding,train,ETmduuDWBpU_000010,1,val,0.4014
+438504,644635,41,skateboard,20239,4DKKuMFGJbE,12,skateboarding,train,4DKKuMFGJbE_000012,1,val,0.4783
+177160,639216,41,skateboard,124066,_uzQmVFbwQg,0,skateboarding,train,_uzQmVFbwQg_000000,1,val,0.656
+46978,1477456,41,skateboard,162559,mcFoZ2aPa78,10,skateboarding,train,mcFoZ2aPa78_000010,1,val,0.8747
+48130,645609,41,skateboard,135682,djjpoKY1gMM,70,skateboarding,train,djjpoKY1gMM_000070,1,val,0.3347
+314092,639904,41,skateboard,79556,M617nOQQ1MA,0,skateboarding,train,M617nOQQ1MA_000000,1,val,0.5902
+445621,640562,41,skateboard,154060,jpKiD-ob3y0,0,skateboarding,train,jpKiD-ob3y0_000000,1,val,0.466
+184820,2181036,41,skateboard,28435,6Z5OKCiviG8,10,skateboarding,train,6Z5OKCiviG8_000010,1,val,0.4951
+185838,645111,41,skateboard,109658,WDtjd0AyT_U,0,skateboarding,train,WDtjd0AyT_U_000000,1,val,0.2625
+193006,640943,41,skateboard,143372,gHSDJ66qpjU,504,skateboarding,train,gHSDJ66qpjU_000504,1,val,0.4523
+455393,642199,41,skateboard,138237,eaisBPKb2wM,0,skateboarding,train,eaisBPKb2wM_000000,1,val,0.6159
+199225,638661,41,skateboard,146148,hANReLhbS7s,380,skateboarding,train,hANReLhbS7s_000380,1,val,0.2809
+201664,641247,41,skateboard,35405,8b4aEnaqVg8,50,skateboarding,train,8b4aEnaqVg8_000050,1,val,0.3468
+333663,638650,41,skateboard,121488,_3UhOCg5d-Y,5,skateboarding,train,_3UhOCg5d-Y_000005,1,val,0.3305
+472012,643611,41,skateboard,178567,s7_J_6ceRwY,0,skateboarding,train,s7_J_6ceRwY_000000,1,val,0.5033
+210749,639674,41,skateboard,74312,KRWcALcTYjw,30,skateboarding,train,KRWcALcTYjw_000030,1,val,0.6373
+80117,641396,41,skateboard,10082,1Y7ePpJqt_M,0,skateboarding,train,1Y7ePpJqt_M_000000,1,val,0.5288
+344307,646039,41,skateboard,32903,7qET-UAxBP4,130,skateboarding,train,7qET-UAxBP4_000130,1,val,0.3469
+478525,2181305,41,skateboard,175312,qxxuCMh_M3w,100,skateboarding,train,qxxuCMh_M3w_000100,1,val,0.4144
+348701,639742,41,skateboard,179808,sf_n4szstWY,0,skateboarding,train,sf_n4szstWY_000000,1,val,0.7037
+348730,639432,41,skateboard,176532,rNhpHsoBuO0,10,skateboarding,train,rNhpHsoBuO0_000010,1,val,0.21
+225402,640150,41,skateboard,139403,ez0ckMG0sjA,158,skateboarding,train,ez0ckMG0sjA_000158,1,val,0.5711
+97672,643869,41,skateboard,88428,P3ZXktbwKJI,328,skateboarding,train,P3ZXktbwKJI_000328,1,val,0.4417
+360181,641031,41,skateboard,163781,n0OKnb2b7Rc,120,skateboarding,train,n0OKnb2b7Rc_000120,1,val,0.406
+99064,644158,41,skateboard,40937,AIpAenUQkSI,30,skateboarding,train,AIpAenUQkSI_000030,1,val,0.7574
+230503,641003,41,skateboard,57802,FFYIcy6QY00,228,skateboarding,train,FFYIcy6QY00_000228,1,val,0.702
+233991,638812,41,skateboard,85457,O4LdjwlsGKI,44,skateboarding,train,O4LdjwlsGKI_000044,1,val,0.6789
+103699,642376,41,skateboard,7835,0x8QF7xZRjE,17,skateboarding,train,0x8QF7xZRjE_000017,1,val,0.4698
+367710,638645,41,skateboard,154357,jvhvMROMp0k,0,skateboarding,train,jvhvMROMp0k_000000,1,val,0.3976
+109308,642936,41,skateboard,79,-0DIFwkUpjQ,50,skateboarding,train,-0DIFwkUpjQ_000050,1,val,0.6675
+372620,643259,41,skateboard,110511,WWonKoc6XQw,10,skateboarding,train,WWonKoc6XQw_000010,1,val,0.384
+372874,641417,41,skateboard,139188,eujnJZiZdVE,0,skateboarding,train,eujnJZiZdVE_000000,1,val,0.563
+117205,640976,41,skateboard,25539,5idyiZ2MIpE,30,skateboarding,train,5idyiZ2MIpE_000030,1,val,0.3353
+119743,641027,41,skateboard,11516,1v6gqgsDrJY,150,skateboarding,train,1v6gqgsDrJY_000150,1,val,0.2064
+256386,1474604,41,skateboard,56048,Eh17Cikzf3k,0,skateboarding,train,Eh17Cikzf3k_000000,1,val,0.4847
+532684,581085,22,elephant,50458,D5IKn5Pbbhg,44,elephant trumpeting,train,D5IKn5Pbbhg_000044,1,val,0.2388
+73936,585291,22,elephant,36487,8yJFgYQh0wQ,51,elephant trumpeting,train,8yJFgYQh0wQ_000051,1,val,0.4682
+450841,582226,22,elephant,167975,oRPzNqQkH88,15,elephant trumpeting,train,oRPzNqQkH88_000015,1,val,0.5519
+16704,583631,22,elephant,111017,WfczFmTUT0o,8,elephant trumpeting,train,WfczFmTUT0o_000008,1,val,0.655
+557497,583092,22,elephant,98761,SUu_78EzPjk,32,elephant trumpeting,train,SUu_78EzPjk_000032,1,val,0.5168
+148004,585029,22,elephant,36893,95e_v3RnxAc,1,elephant trumpeting,train,95e_v3RnxAc_000001,1,val,0.5514
+328246,2175148,22,elephant,77856,LYt0fwrkkAk,22,elephant trumpeting,train,LYt0fwrkkAk_000022,1,val,0.2966
+8816,580565,22,elephant,2804,-fuhtk0F6Ww,30,elephant trumpeting,train,-fuhtk0F6Ww_000030,1,val,0.6806
+148196,580252,22,elephant,35467,8cIS7mlJxPo,0,elephant trumpeting,train,8cIS7mlJxPo_000000,1,val,0.4913
+467727,582780,22,elephant,131715,cPq2oS9kP0Y,105,elephant trumpeting,train,cPq2oS9kP0Y_000105,1,val,0.5757
+434962,580021,22,elephant,89944,PZQGQsjmALQ,19,elephant trumpeting,train,PZQGQsjmALQ_000019,1,val,0.4302
+435136,582608,22,elephant,15208,2u2EnV5FxdY,40,elephant trumpeting,train,2u2EnV5FxdY_000040,1,val,0.4314
+197599,585062,22,elephant,170567,pJRFdKN1cik,101,elephant trumpeting,train,pJRFdKN1cik_000101,1,val,0.4373
+9202,583968,22,elephant,111018,WfczFmTUT0o,34,elephant trumpeting,train,WfczFmTUT0o_000034,1,val,0.3818
+549928,583110,22,elephant,54793,EK56Obpu5ME,67,elephant trumpeting,train,EK56Obpu5ME_000067,1,val,0.4293
+369703,1409515,22,elephant,181757,tY0ba7snoek,5,elephant trumpeting,train,tY0ba7snoek_000005,1,val,0.2776
+189542,582032,22,elephant,142420,fy3-UPb_z4k,17,elephant trumpeting,train,fy3-UPb_z4k_000017,1,val,0.4369
+459942,580293,22,elephant,138107,eYmU1ABNp3U,2,elephant trumpeting,train,eYmU1ABNp3U_000002,1,val,0.4298
+468141,583567,22,elephant,9782,1TDm3qxTMUk,10,elephant trumpeting,train,1TDm3qxTMUk_000010,1,val,0.3772
+312539,580370,22,elephant,9599,1PxUE4YchxU,131,elephant trumpeting,train,1PxUE4YchxU_000131,1,val,0.6898
+329055,1821234,22,elephant,118931,ZE2MdkwYvK0,38,elephant trumpeting,train,ZE2MdkwYvK0_000038,1,val,0.5066
+566681,581001,22,elephant,14175,2b4YG1uPMuc,15,elephant trumpeting,train,2b4YG1uPMuc_000015,1,val,0.583
+67116,1821717,22,elephant,72247,JlpursH-h6k,20,elephant trumpeting,train,JlpursH-h6k_000020,1,val,0.5366
+206415,581890,22,elephant,153934,jmuIO37fSyU,43,elephant trumpeting,train,jmuIO37fSyU_000043,1,val,0.5106
+411225,584364,22,elephant,125159,aGOCHi_DVsA,34,elephant trumpeting,train,aGOCHi_DVsA_000034,1,val,0.4136
+393578,163831,6,bus,93991,QtoblriTsLY,20,driving buses,train,QtoblriTsLY_000020,1,val,0.4876
+265168,169287,6,bus,26055,5ryrOVOdPdk,30,driving buses,train,5ryrOVOdPdk_000030,1,val,0.4557
+4988,165666,6,bus,111854,Wwumh_ADl9M,30,driving buses,train,Wwumh_ADl9M_000030,1,val,0.3694
+531163,365894,6,bus,117993,YvuHBp0F-NA,30,driving buses,train,YvuHBp0F-NA_000030,1,val,0.5135
+531844,169084,6,bus,143163,gCs1kiIAk48,20,driving buses,train,gCs1kiIAk48_000020,1,val,0.3959
+9542,165410,6,bus,20233,4DIye42_0nQ,28,driving buses,train,4DIye42_0nQ_000028,1,val,0.8479
+273245,165457,6,bus,98169,SHWDAkWC02g,20,driving buses,train,SHWDAkWC02g_000020,1,val,0.4933
+11402,365978,6,bus,150364,iZQrxfmjIKw,7,driving buses,train,iZQrxfmjIKw_000007,1,val,0.7605
+144453,1365400,6,bus,136785,e6_D1rEcOuk,20,driving buses,train,e6_D1rEcOuk_000020,1,val,0.3115
+275758,163190,6,bus,137198,eFr37MupVPM,500,driving buses,train,eFr37MupVPM_000500,1,val,0.2228
+275843,167020,6,bus,139139,etwEytPFSZk,190,driving buses,train,etwEytPFSZk_000190,1,val,0.4493
+406920,165869,6,bus,14475,2fpyWh6LWCI,30,driving buses,train,2fpyWh6LWCI_000030,1,val,0.7374
+14484,268068,6,bus,137367,eJZdoY4z6Zc,11,driving buses,train,eJZdoY4z6Zc_000011,1,val,0.4866
+408047,165865,6,bus,101317,TLi1S31gC7I,30,driving buses,train,TLi1S31gC7I_000030,1,val,0.3428
+14886,167026,6,bus,49553,CoqSQVRPFyU,29,driving buses,train,CoqSQVRPFyU_000029,1,val,0.4621
+408950,163803,6,bus,36514,8ypmrG6ilfw,30,driving buses,train,8ypmrG6ilfw_000030,1,val,0.5839
+540561,366188,6,bus,41117,ALg96t2gN_c,0,driving buses,train,ALg96t2gN_c_000000,1,val,0.0804
+541251,248253,6,bus,32971,7rXDSn9-iIo,30,driving buses,train,7rXDSn9-iIo_000030,1,val,0.5541
+18158,163599,6,bus,73657,KDJrZirzscw,90,driving buses,train,KDJrZirzscw_000090,1,val,0.8221
+281317,1794744,6,bus,134823,dSpwPEC4CSA,30,driving buses,train,dSpwPEC4CSA_000030,1,val,0.6468
+282658,1794946,6,bus,189698,woOohzYFMyo,110,driving buses,train,woOohzYFMyo_000110,1,val,0.8293
+21248,168626,6,bus,179190,sOisfqKmCvw,520,driving buses,train,sOisfqKmCvw_000520,1,val,0.4745
+549119,168762,6,bus,28009,6Q7mmUYhlfM,230,driving buses,train,6Q7mmUYhlfM_000230,1,val,0.4849
+26078,164259,6,bus,127969,b9ymfbB82lM,30,driving buses,train,b9ymfbB82lM_000030,1,val,0.4678
+26895,165905,6,bus,166403,ntdT6-oPMDY,8,driving buses,train,ntdT6-oPMDY_000008,1,val,0.7549
+158198,162904,6,bus,15182,2tXX2-Su_vg,100,driving buses,train,2tXX2-Su_vg_000100,1,val,0.1671
+289767,168311,6,bus,114436,Xl_HLam_WtU,1,driving buses,train,Xl_HLam_WtU_000001,1,val,0.412
+27777,2049480,6,bus,56868,ExCW9lyOnG4,480,driving buses,train,ExCW9lyOnG4_000480,1,val,0.0229
+295340,162806,6,bus,118641,Z81jyZ_ERks,30,driving buses,train,Z81jyZ_ERks_000030,1,val,0.2726
+557804,1794687,6,bus,111741,WuNx-4iV0B4,30,driving buses,train,WuNx-4iV0B4_000030,1,val,0.5985
+165455,163451,6,bus,78986,Lv7PHgGeMpU,30,driving buses,train,Lv7PHgGeMpU_000030,1,val,0.4076
+167083,168736,6,bus,91392,Q-pq3tMDiew,20,driving buses,train,Q-pq3tMDiew_000020,1,val,0.1062
+36029,1794450,6,bus,83719,NU2oWhlEWss,100,driving buses,train,NU2oWhlEWss_000100,1,val,0.8495
+560571,166393,6,bus,137108,eDlIyRYCyBs,26,driving buses,train,eDlIyRYCyBs_000026,1,val,0.4843
+36522,166882,6,bus,180317,svKYj1rBIAQ,50,driving buses,train,svKYj1rBIAQ_000050,1,val,0.7062
+431921,1364668,6,bus,74512,KUtrHWgNxpM,270,driving buses,train,KUtrHWgNxpM_000270,1,val,0.6978
+563514,166523,6,bus,143731,gP2VX1LL8sY,590,driving buses,train,gP2VX1LL8sY_000590,1,val,0.6167
+40517,168741,6,bus,12201,25P7qZO7D5E,30,driving buses,train,25P7qZO7D5E_000030,1,val,0.4106
+171841,366073,6,bus,44656,BNU4JwCGaMw,220,driving buses,train,BNU4JwCGaMw_000220,1,val,0.4549
+565740,1794510,6,bus,110465,WVgwe28G36U,390,driving buses,train,WVgwe28G36U_000390,1,val,0.6913
+434940,2171634,6,bus,160635,lywvMxZFPpg,30,driving buses,train,lywvMxZFPpg_000030,1,val,0.8163
+435929,1794783,6,bus,57679,FCz5oqzBPdI,13,driving buses,train,FCz5oqzBPdI_000013,1,val,0.5186
+45089,163889,6,bus,166427,nu5VmYIBcA0,160,driving buses,train,nu5VmYIBcA0_000160,1,val,0.1451
+177060,167186,6,bus,170643,pKocHeUdHjQ,80,driving buses,train,pKocHeUdHjQ_000080,1,val,0.545
+572767,1794173,6,bus,177070,rZtem38QGbY,30,driving buses,train,rZtem38QGbY_000030,1,val,0.8979
+49551,1366266,6,bus,116885,YZ6PNCo7i-g,70,driving buses,train,YZ6PNCo7i-g_000070,1,val,0.0622
+50586,365566,6,bus,106817,VDt_AZzU-iY,30,driving buses,train,VDt_AZzU-iY_000030,1,val,0.4854
+50752,366288,6,bus,93891,QraRwa-zi38,20,driving buses,train,QraRwa-zi38_000020,1,val,0.44
+445220,163314,6,bus,87604,OmBQ4A43AF0,220,driving buses,train,OmBQ4A43AF0_000220,1,val,0.5134
+576879,166090,6,bus,195975,yux38Y_F-58,60,driving buses,train,yux38Y_F-58_000060,1,val,0.4992
+314986,1364818,6,bus,117867,YtEubk3DFqM,30,driving buses,train,YtEubk3DFqM_000030,1,val,0.532
+53406,165422,6,bus,68827,IhWgOiqyk1c,500,driving buses,train,IhWgOiqyk1c_000500,1,val,0.5363
+316777,2171597,6,bus,177977,rumyKL1lj_4,0,driving buses,train,rumyKL1lj_4_000000,1,val,0.6407
+56109,165787,6,bus,25038,5_r1yLGXfUw,30,driving buses,train,5_r1yLGXfUw_000030,1,val,0.7626
+454755,167033,6,bus,42252,Af8RGPwbQ6I,9,driving buses,train,Af8RGPwbQ6I_000009,1,val,0.3675
+324958,164055,6,bus,13678,2UvIq6jvklE,30,driving buses,train,2UvIq6jvklE_000030,1,val,0.8831
+62815,169299,6,bus,186421,vX1ekdWISCI,30,driving buses,train,vX1ekdWISCI_000030,1,val,0.5148
+457948,167913,6,bus,41286,AOb08q0Sivc,30,driving buses,train,AOb08q0Sivc_000030,1,val,0.4846
+65245,168143,6,bus,86072,OGA2oTPTsE8,30,driving buses,train,OGA2oTPTsE8_000030,1,val,0.0954
+197237,365587,6,bus,165141,nTod3JjP2D8,30,driving buses,train,nTod3JjP2D8_000030,1,val,0.4312
+67373,1364511,6,bus,122192,_IL3LuPudVY,450,driving buses,train,_IL3LuPudVY_000450,1,val,0.5322
+67749,168482,6,bus,119103,ZHlMxFAGeDE,30,driving buses,train,ZHlMxFAGeDE_000030,1,val,0.4299
+330649,163927,6,bus,89807,PXBvcucFV3A,60,driving buses,train,PXBvcucFV3A_000060,1,val,0.245
+331214,1794937,6,bus,93756,Qp9sSboviYo,22,driving buses,train,Qp9sSboviYo_000022,1,val,0.7605
+527704,322982,77,cell phone,62657,GnHVWzH2AEo,122,cell phone buzzing,train,GnHVWzH2AEo_000122,1,val,0.774
+528729,328289,77,cell phone,115252,Y1ZSxP2XSQw,256,cell phone buzzing,train,Y1ZSxP2XSQw_000256,1,val,0.3102
+135671,2137287,77,cell phone,123162,_dAGlAQF4HA,2,cell phone buzzing,train,_dAGlAQF4HA_000002,1,val,0.0753
+9760,1638132,77,cell phone,174490,qeZuJG3Jfhk,77,cell phone buzzing,train,qeZuJG3Jfhk_000077,1,val,0.1417
+10825,322348,77,cell phone,85810,OAkiJXBdkV0,0,cell phone buzzing,train,OAkiJXBdkV0_000000,1,val,0.674
+11619,322338,77,cell phone,183335,u6B51LpBvSc,86,cell phone buzzing,train,u6B51LpBvSc_000086,1,val,0.1847
+274916,1637493,77,cell phone,153103,jVwGfbqn760,10,cell phone buzzing,train,jVwGfbqn760_000010,1,val,0.6562
+275917,325740,77,cell phone,142104,frpK2mmpj8Q,18,cell phone buzzing,train,frpK2mmpj8Q_000018,1,val,0.553
+505924,302207,37,sports ball,34574,8M7_OoaSvPo,220,shot football,train,8M7_OoaSvPo_000220,1,val,0.0965
+348299,300419,37,sports ball,148979,i5DodCtQSRc,138,shot football,train,i5DodCtQSRc_000138,1,val,0.6706
+346407,304496,37,sports ball,75362,KkIuqGsZfnM,233,shot football,train,KkIuqGsZfnM_000233,1,val,0.448
+153921,301935,37,sports ball,5082,0EDj8eGlEJY,299,shot football,train,0EDj8eGlEJY_000299,1,val,0.898
+233904,300970,37,sports ball,7516,0ruHvSkfoB8,154,shot football,train,0ruHvSkfoB8_000154,1,val,0.5023
+316012,307288,37,sports ball,194370,yNeD-KanEdU,309,shot football,train,yNeD-KanEdU_000309,1,val,0.4261
+289444,301083,37,sports ball,179868,sgqkxJ9rVwI,184,shot football,train,sgqkxJ9rVwI_000184,1,val,0.4951
+524966,300581,37,sports ball,125633,aQMuBjKBTaU,1092,shot football,train,aQMuBjKBTaU_001092,1,val,0.6445
+576188,301368,37,sports ball,8656,1ABfgNr8Pkw,234,shot football,train,1ABfgNr8Pkw_000234,1,val,0.1611
+420593,304396,37,sports ball,38162,9UFo_Qu6tfY,138,shot football,train,9UFo_Qu6tfY_000138,1,val,0.4952
+518957,302612,37,sports ball,105419,Ujv4pqQvcdQ,46,shot football,train,Ujv4pqQvcdQ_000046,1,val,0.4988
+68408,303275,37,sports ball,43679,B5ci58-7gqE,16,shot football,train,B5ci58-7gqE_000016,1,val,0.5398
+285588,301911,37,sports ball,194355,yNACYFOTN5E,97,shot football,train,yNACYFOTN5E_000097,1,val,0.2701
+248879,301226,37,sports ball,112962,XINmeN--FPw,195,shot football,train,XINmeN--FPw_000195,1,val,0.0887
+222283,300566,37,sports ball,126155,a_H3ARhV1o4,37,shot football,train,a_H3ARhV1o4_000037,1,val,0.5523
+427135,301164,37,sports ball,116163,YKI7qy55HBg,88,shot football,train,YKI7qy55HBg_000088,1,val,0.4786
+115854,301845,37,sports ball,44764,BQ0_TuaVsaU,91,shot football,train,BQ0_TuaVsaU_000091,1,val,0.4417
+262389,1790333,4,motorcycle,7340,0p68pGdkUnE,20,driving motorcycle,train,0p68pGdkUnE_000020,1,val,0.3963
+263146,151843,4,motorcycle,51827,DVPQyYPNHL0,0,driving motorcycle,train,DVPQyYPNHL0_000000,1,val,0.4946
+4246,150344,4,motorcycle,176084,rEa49nZoDgo,190,driving motorcycle,train,rEa49nZoDgo_000190,1,val,0.4917
+529968,153006,4,motorcycle,195972,yuw4WxbDOoo,22,driving motorcycle,train,yuw4WxbDOoo_000022,1,val,0.5701
+6233,148147,4,motorcycle,91409,Q0DePnUwnFs,50,driving motorcycle,train,Q0DePnUwnFs_000050,1,val,0.8938
+401780,153134,4,motorcycle,71757,Jbx2KjcqZB8,0,driving motorcycle,train,Jbx2KjcqZB8_000000,1,val,0.5607
+142629,2048088,4,motorcycle,172172,psE-fGtxq-Q,70,driving motorcycle,train,psE-fGtxq-Q_000070,1,val,0.0805
+535950,246502,4,motorcycle,96742,RlspwwY56fE,60,driving motorcycle,train,RlspwwY56fE_000060,1,val,0.1751
+142774,155455,4,motorcycle,167262,oBrRQ5SiJTQ,210,driving motorcycle,train,oBrRQ5SiJTQ_000210,1,val,0.5454
+12109,1361480,4,motorcycle,70282,J9f8YILjQdA,450,driving motorcycle,train,J9f8YILjQdA_000450,1,val,0.0479
+274528,153125,4,motorcycle,105085,UcIJHsOFrMM,10,driving motorcycle,train,UcIJHsOFrMM_000010,1,val,0.2305
+12818,153779,4,motorcycle,104832,UYJ2wHINwaM,20,driving motorcycle,train,UYJ2wHINwaM_000020,1,val,0.6242
+540187,150532,4,motorcycle,74057,KM-xao3I4jc,100,driving motorcycle,train,KM-xao3I4jc_000100,1,val,0.4352
+540806,2047901,4,motorcycle,181320,tN88vxHFWb8,230,driving motorcycle,train,tN88vxHFWb8_000230,1,val,0.6313
+147930,147982,4,motorcycle,192269,xeh518pfyQU,230,driving motorcycle,train,xeh518pfyQU_000230,1,val,0.7605
+17859,2047996,4,motorcycle,59757,Fsfqb4LKivQ,190,driving motorcycle,train,Fsfqb4LKivQ_000190,1,val,0.1053
+542450,149273,4,motorcycle,170913,pR74yAi0elU,50,driving motorcycle,train,pR74yAi0elU_000050,1,val,0.3836
+543407,148594,4,motorcycle,162422,m_CHZlZS3Gg,130,driving motorcycle,train,m_CHZlZS3Gg_000130,1,val,0.5837
+282130,150652,4,motorcycle,60451,G5Zk3PqFcVY,20,driving motorcycle,train,G5Zk3PqFcVY_000020,1,val,0.372
+285149,150618,4,motorcycle,171793,pkjZRdhG-L0,0,driving motorcycle,train,pkjZRdhG-L0_000000,1,val,0.4949
+158286,149837,4,motorcycle,73421,K8Dfq0wuGhE,0,driving motorcycle,train,K8Dfq0wuGhE_000000,1,val,0.6733
+159175,149554,4,motorcycle,69401,IsSZkQsao-w,0,driving motorcycle,train,IsSZkQsao-w_000000,1,val,0.6227
+425148,151620,4,motorcycle,32724,7mONkBQWLJE,30,driving motorcycle,train,7mONkBQWLJE_000030,1,val,0.464
+558587,1195830,4,motorcycle,116658,YUicuOVLcX0,50,driving motorcycle,train,YUicuOVLcX0_000050,1,val,0.4673
+34828,148324,4,motorcycle,5004,0CrFJ3YqIbk,40,driving motorcycle,train,0CrFJ3YqIbk_000040,1,val,0.5382
+168890,151023,4,motorcycle,172851,q5QKQQQNVvc,40,driving motorcycle,train,q5QKQQQNVvc_000040,1,val,0.4061
+562296,148370,4,motorcycle,135372,dd8ExHtH4qM,300,driving motorcycle,train,dd8ExHtH4qM_000300,1,val,0.4987
+40535,153993,4,motorcycle,26799,64507_lC-tE,10,driving motorcycle,train,64507_lC-tE_000010,1,val,0.729
+567171,150826,4,motorcycle,48663,CZdjlDB-meY,380,driving motorcycle,train,CZdjlDB-meY_000380,1,val,0.4338
+174019,148076,4,motorcycle,125033,aEKGJCLnMs4,50,driving motorcycle,train,aEKGJCLnMs4_000050,1,val,0.559
+568972,2047753,4,motorcycle,97714,S74lepp8DIo,0,driving motorcycle,train,S74lepp8DIo_000000,1,val,0.5878
+575904,1360587,4,motorcycle,94133,Qwj_bCDHZFA,0,driving motorcycle,train,Qwj_bCDHZFA_000000,1,val,0.0429
+183068,151978,4,motorcycle,129503,bea5I3jhCCQ,80,driving motorcycle,train,bea5I3jhCCQ_000080,1,val,0.1207
+183964,151351,4,motorcycle,69234,IpCfDQY7iNs,110,driving motorcycle,train,IpCfDQY7iNs_000110,1,val,0.1055
+578099,148589,4,motorcycle,146019,h7UmTboSOqY,30,driving motorcycle,train,h7UmTboSOqY_000030,1,val,0.4568
+447345,150038,4,motorcycle,113808,XZlo3wX92E4,349,driving motorcycle,train,XZlo3wX92E4_000349,1,val,0.456
+317036,151377,4,motorcycle,27595,6HBz0_dKnJQ,80,driving motorcycle,train,6HBz0_dKnJQ_000080,1,val,0.9143
+449847,150160,4,motorcycle,69764,IzvcTbOVCns,30,driving motorcycle,train,IzvcTbOVCns_000030,1,val,0.5942
+450182,149873,4,motorcycle,77828,LYP0nFAka3Y,60,driving motorcycle,train,LYP0nFAka3Y_000060,1,val,0.6753
+453799,150600,4,motorcycle,192405,xhDNcvAzWDQ,210,driving motorcycle,train,xhDNcvAzWDQ_000210,1,val,0.4939
+456344,154852,4,motorcycle,51991,DYCZEs43JBE,20,driving motorcycle,train,DYCZEs43JBE_000020,1,val,0.0762
+325557,152494,4,motorcycle,5585,0NQhj_mvLss,30,driving motorcycle,train,0NQhj_mvLss_000030,1,val,0.4662
+457725,150901,4,motorcycle,126914,aoj9IJ7rwMg,200,driving motorcycle,train,aoj9IJ7rwMg_000200,1,val,0.4537
+64723,2171227,4,motorcycle,159089,lV1y0Zl4v88,300,driving motorcycle,train,lV1y0Zl4v88_000300,1,val,0.5564
+67080,151627,4,motorcycle,22832,4yT3jn57Eos,150,driving motorcycle,train,4yT3jn57Eos_000150,1,val,0.3526
+70744,1791763,4,motorcycle,34500,8KY_vTP2wqQ,80,driving motorcycle,train,8KY_vTP2wqQ_000080,1,val,0.8007
+71675,148325,4,motorcycle,58723,FYIKIEy4FGk,0,driving motorcycle,train,FYIKIEy4FGk_000000,1,val,0.4115
+334441,155436,4,motorcycle,115798,YCisEq9cbzM,150,driving motorcycle,train,YCisEq9cbzM_000150,1,val,0.4766
+466971,154682,4,motorcycle,80987,MZofS7ieIXM,80,driving motorcycle,train,MZofS7ieIXM_000080,1,val,0.4567
+467778,154623,4,motorcycle,175517,r1C2z48W3aM,20,driving motorcycle,train,r1C2z48W3aM_000020,1,val,0.3798
+468953,150569,4,motorcycle,168897,okm2uJsFwic,20,driving motorcycle,train,okm2uJsFwic_000020,1,val,0.8258
+470189,150075,4,motorcycle,197351,zO9xRJt04rg,50,driving motorcycle,train,zO9xRJt04rg_000050,1,val,0.5757
+470932,2048591,4,motorcycle,73834,KHW4f1r_atQ,0,driving motorcycle,train,KHW4f1r_atQ_000000,1,val,0.0989
+477069,2047451,4,motorcycle,188827,wXAMJo5FpRk,10,driving motorcycle,train,wXAMJo5FpRk_000010,1,val,0.3642
+84277,148905,4,motorcycle,183780,uGRyzqeBy9Y,170,driving motorcycle,train,uGRyzqeBy9Y_000170,1,val,0.6945
+86763,149290,4,motorcycle,45836,Bj9xsA5npYU,20,driving motorcycle,train,Bj9xsA5npYU_000020,1,val,0.5243
+218703,149448,4,motorcycle,97772,S8OtzSd-cVs,190,driving motorcycle,train,S8OtzSd-cVs_000190,1,val,0.2817
+222608,149683,4,motorcycle,57647,FCOv6a1wO9A,30,driving motorcycle,train,FCOv6a1wO9A_000030,1,val,0.4859
+225731,155382,4,motorcycle,36152,8qu6FPEczzA,30,driving motorcycle,train,8qu6FPEczzA_000030,1,val,0.4534
+488387,153398,4,motorcycle,138809,enACDT3d8vo,100,driving motorcycle,train,enACDT3d8vo_000100,1,val,0.4551
+98038,155361,4,motorcycle,37802,9MjZ78nVgUE,240,driving motorcycle,train,9MjZ78nVgUE_000240,1,val,0.5965
+360374,1790960,4,motorcycle,101363,TMjH5uHVCLs,30,driving motorcycle,train,TMjH5uHVCLs_000030,1,val,0.5448
+231315,2204126,4,motorcycle,93695,Qntpme2J0Dc,10,driving motorcycle,train,Qntpme2J0Dc_000010,1,val,0.5504
+232262,150811,4,motorcycle,12740,2FCpbpy7hFc,50,driving motorcycle,train,2FCpbpy7hFc_000050,1,val,0.0637
+494642,2048571,4,motorcycle,21627,4blQ5wRV7XA,30,driving motorcycle,train,4blQ5wRV7XA_000030,1,val,0.1638
+494833,148115,4,motorcycle,188456,wOYm0kirXPQ,120,driving motorcycle,train,wOYm0kirXPQ_000120,1,val,0.5448
+494968,365178,4,motorcycle,171259,pZ3rcl-tnYk,0,driving motorcycle,train,pZ3rcl-tnYk_000000,1,val,0.513
+495570,149258,4,motorcycle,149358,iD8gRmmiiqU,130,driving motorcycle,train,iD8gRmmiiqU_000130,1,val,0.2022
+102704,150847,4,motorcycle,51400,DNO64yhcEBM,20,driving motorcycle,train,DNO64yhcEBM_000020,1,val,0.7214
+107881,154582,4,motorcycle,23717,5CRiiqXAJmM,20,driving motorcycle,train,5CRiiqXAJmM_000020,1,val,0.4601
+371021,2209266,4,motorcycle,163014,mlSg4079dHs,24,driving motorcycle,train,mlSg4079dHs_000024,1,val,0.3967
+372413,149879,4,motorcycle,12138,24aIWeG8Mds,20,driving motorcycle,train,24aIWeG8Mds_000020,1,val,0.844
+242762,152127,4,motorcycle,48981,Cej5WLJdYl0,22,driving motorcycle,train,Cej5WLJdYl0_000022,1,val,0.5018
+508140,153983,4,motorcycle,143486,gJbMwvsUyA8,0,driving motorcycle,train,gJbMwvsUyA8_000000,1,val,0.535
+246590,152357,4,motorcycle,111361,WltaogYqCBw,140,driving motorcycle,train,WltaogYqCBw_000140,1,val,0.5369
+379064,148537,4,motorcycle,44005,BB64bbkZe80,80,driving motorcycle,train,BB64bbkZe80_000080,1,val,0.4917
+379193,154003,4,motorcycle,34907,8SKX8y7TrsM,30,driving motorcycle,train,8SKX8y7TrsM_000030,1,val,0.4861
+514864,1791129,4,motorcycle,52252,Dbi2L5z8U-w,20,driving motorcycle,train,Dbi2L5z8U-w_000020,1,val,0.3851
+127296,1790630,4,motorcycle,19478,40bPcOiYAVY,110,driving motorcycle,train,40bPcOiYAVY_000110,1,val,0.879
+390348,149594,4,motorcycle,143945,gSpI419mDBw,150,driving motorcycle,train,gSpI419mDBw_000150,1,val,0.439
+129371,150238,4,motorcycle,114779,XtLLwG9cdSE,90,driving motorcycle,train,XtLLwG9cdSE_000090,1,val,0.6089
+129587,148203,4,motorcycle,66600,I1g3GlTvLPQ,10,driving motorcycle,train,I1g3GlTvLPQ_000010,1,val,0.1202
+391801,148703,4,motorcycle,140692,fPT4JNeYCZU,100,driving motorcycle,train,fPT4JNeYCZU_000100,1,val,0.4577
