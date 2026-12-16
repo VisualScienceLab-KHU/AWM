@@ -5,6 +5,7 @@ Official PyTorch implementation of **Align What Matters (AWM)**.
 > Wongyu Lee, YoungBin Kim, KunHo Heo, and MyeongAh Cho. \
 > *IEEE Transactions on Multimedia*, 2026
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.24416-b31b1b.svg?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.24416)
 [![Paper](https://img.shields.io/badge/Paper-IEEE%20TMM-b31b1b.svg?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11783166)
 [![Project Page](https://img.shields.io/badge/Project-Page-2563eb.svg?style=flat-square&logo=googlechrome&logoColor=white)](https://visualsciencelab-khu.github.io/AWM_project)
 
